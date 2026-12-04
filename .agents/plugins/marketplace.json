@@ -1,0 +1,20 @@
+{
+  "name": "plainspoken-skills",
+  "interface": {
+    "displayName": "Plainspoken Skills"
+  },
+  "plugins": [
+    {
+      "name": "plainspoken",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

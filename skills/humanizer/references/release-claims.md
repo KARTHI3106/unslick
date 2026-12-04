@@ -1,0 +1,10 @@
+# Checking release claims
+
+1. Identify the draft, the target release if given, and the evidence the user wants checked. Use supplied evidence and repository sources in the requested scope. If a file or revision is unavailable, name the missing evidence and continue with what is available. With no evidence, edit for clarity and label the factual review incomplete.
+2. Break the draft into claims a reader could act on. Check what changed, who is affected, and where the change applies. Look for defaults, limits and units, version boundaries, rollout status, compatibility, and guarantees.
+3. Match each claim to relevant evidence. A diff or implementation can show behavior at a particular revision. A test can document an expected result. Report a passing run only if you have a result and can identify its scope. A spec can show intended behavior. Establish rollout claims from deployment evidence for the target environment. Treat material from a different revision or environment as background unless it also applies to the target.
+4. Classify each claim against the evidence. When editing, apply the supported changes.
+   - **Supported.** Keep the claim and its conditions.
+   - **Contradicted.** Correct the claim when the evidence establishes replacement wording. If it establishes only part, keep that part and flag the rest.
+   - **Unverified.** Flag the claim in the review notes. Keep supported wording in the copy where possible. If sources conflict or the copy would otherwise require guessing, describe the gap and label the copy provisional.
+5. For an edit, check the revised copy for changes in scope, certainty, and units. Return it with a short note for each correction or unresolved claim. For an audit, report the claims, evidence, and findings without revising the copy. Cite a path and line number when available. Otherwise, identify the source and relevant test, section, or observation. When all checked claims are supported, one sentence describing the scope of the check is enough.

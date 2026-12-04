@@ -1,0 +1,13 @@
+{
+  "name": "plainspoken",
+  "displayName": "Plainspoken",
+  "version": "0.2.0",
+  "description": "Edit AI-sounding prose, audit a draft, match a voice, or check research and release claims against evidence.",
+  "author": {
+    "name": "KARTHI3106",
+    "url": "https://github.com/KARTHI3106"
+  },
+  "homepage": "https://github.com/KARTHI3106/plainspoken",
+  "repository": "https://github.com/KARTHI3106/plainspoken",
+  "icon": "./assets/humanizer-icon.svg"
+}

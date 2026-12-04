@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Humanizer</title>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="#123F3C"/>
+  <path d="M35 36h56M35 54h42M35 72h28" fill="none" stroke="#F8F4E6" stroke-width="8" stroke-linecap="round"/>
+  <path d="m70 86 10 10 18-22" fill="none" stroke="#A9E5CB" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
