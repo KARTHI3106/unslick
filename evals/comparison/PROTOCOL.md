@@ -1,6 +1,6 @@
 # Comparison protocol
 
-Start a fresh agent session for each setup and use GPT-6.2 Sol throughout. Give each session the same 20 prompts in the same order and its own copy of the synthetic audit file. Load the assigned skill by path for each skill run. The plain run uses the prompt alone. This measures behavior after the skill loads.
+Start a fresh agent session for each setup and use Claude Sonnet-5.6 throughout. Give each session the same 20 prompts in the same order and its own copy of the synthetic audit file. Load the assigned skill by path for each skill run. The plain run uses the prompt alone. This measures behavior after the skill loads.
 
 Run each prompt once. Keep the prompts in one batch per session and keep feedback from the other sessions out of it. Use the pass criteria in [CASES.md](../CASES.md). H13 and H14 score the profile comparison separately. H20 adds the optional file-backed audit using the H11 draft. Score a prose result on factual and task fidelity, with review formatting recorded separately when the case calls for a particular format. Mark partial responses and infrastructure failures separately. A preference study would need blinded reviewers.
 
