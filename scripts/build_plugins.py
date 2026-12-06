@@ -57,7 +57,7 @@ def package_assets(manifest, host):
 
 
 def build(output):
-    shared_files = skill_files()
+    shared_files = ["LICENSE", (SKILL / "LICENSE").relative_to(ROOT).as_posix(), *skill_files()]
     manifests = {host: read_manifest(files[0]) for host, files in MANIFESTS.items()}
     name = manifests["openai"]["name"]
     version = manifests["openai"]["version"]

@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Add the MIT license to the repository, the standalone skill, and both plugin packages.
+- Put Claude Code first in the README installation section and move the full installation guide and evaluation results into the docs.
+
 ## 0.5.6 release candidate
 
 - Rename the standalone skill to `unslick`. Plugin installations invoke it as `unslick:unslick`.
@@ -7,7 +12,7 @@
 
 ## 0.5.5 release candidate
 
-- Rename the package and marketplace to Unslick. The editorial skill is still named `humanizer`.
+- Rename the package and marketplace to Unslick. Version 0.5.5 kept `humanizer` as the skill name until the 0.5.6 rename.
 - Route light technical edits through an exact-span review and apply only the changes that solve an identified problem.
 
 ## 0.5.4 release candidate

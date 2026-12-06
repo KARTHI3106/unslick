@@ -1,8 +1,8 @@
-# How the repository comparisons informed Humanizer
+# How the repository comparisons informed Unslick
 
-These six repositories are design references for how Humanizer edits, audits, and applies a voice. The current skill instructions show where those ideas appear in practice. [Manual evaluation cases](../evals/CASES.md)
+These six repositories are design references for how Unslick edits, audits, and applies a voice. The current skill instructions show where those ideas appear in practice. [Manual evaluation cases](../evals/CASES.md)
 
-| Repository | Upstream approach | How the idea appears in Humanizer |
+| Repository | Upstream approach | How the idea appears in Unslick |
 | --- | --- | --- |
 | `blader/humanizer` | Ranks 26 writing patterns, checks its first rewrite against the source, and returns the first rewrite, remaining issues, and final copy for pasted text. [Core skill](https://github.com/blader/humanizer/blob/main/SKILL.md) · [Pattern list](https://github.com/blader/humanizer#the-26-patterns) | Scan for material patterns, edit the smallest span that solves each problem, and review the result for meaning and voice. An ordinary edit returns the revised copy directly. [Core skill](../skills/unslick/SKILL.md) · [Writing patterns](../skills/unslick/references/writing-patterns.md) |
 | `SalZaki/antislop` | Shares a detection spec across rewrite, detection, and scoring skills. It combines deterministic counts with model judgment and reports the location and wording of each finding. [Shared spec](https://github.com/SalZaki/antislop/blob/main/shared/spec.md) · [Detection skill](https://github.com/SalZaki/antislop/blob/main/skills/detect-ai-slop/SKILL.md) | Editing and auditing use the same writing-pattern reference. The read-only audit uses editorial judgment and gives the location, exact quote, effect on the reader, and a possible fix. [Core skill](../skills/unslick/SKILL.md) · [Writing patterns](../skills/unslick/references/writing-patterns.md) |
@@ -26,6 +26,6 @@ Upstream projects report different kinds of checks, including model-judged prefe
 | Anbeeld/WRITING.md | The ruleset contains pre-delivery checks for facts, genre, voice, and markup. The public materials reviewed here document how to review each output. [README](https://github.com/Anbeeld/WRITING.md/blob/main/README.md) · [Required checks](https://github.com/Anbeeld/WRITING.md/blob/main/WRITING.md#required-checks) |
 | petergyang/no-ai-slop | The README links a pass/fail self-review rubric that the model applies after editing. It covers voice, factual preservation, and useful wording. [README](https://github.com/petergyang/no-ai-slop#whats-inside) · [Rubric](https://github.com/petergyang/no-ai-slop/blob/main/skills/no-ai-slop/eval.md) |
 
-## What Humanizer tested directly
+## What Unslick tested directly
 
 The 20-case comparison used `blader/humanizer` v4.0.0 and a task-only prompt as the only baselines for this skill. Each setup answered the same synthetic prompts once, and the author scored each response against the repo rubric. The research evidence check was added after this benchmark and evaluated separately in seven synthetic cases in one agent session. [Comparison protocol](../evals/comparison/PROTOCOL.md) · [Case-by-case comparison](../evals/comparison/RESULTS.md) · [Research evidence results](../evals/research-evidence/RESULTS.md)

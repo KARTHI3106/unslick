@@ -9,6 +9,7 @@
   },
   "homepage": "https://github.com/KARTHI3106/unslick",
   "repository": "https://github.com/KARTHI3106/unslick",
+  "license": "MIT",
   "extensions": {
     "com.openai": {
       "interface": {
