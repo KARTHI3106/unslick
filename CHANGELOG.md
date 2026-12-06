@@ -4,6 +4,9 @@
 
 - Add the MIT license to the repository, the standalone skill, and both plugin packages.
 - Put Claude Code first in the README installation section and move the full installation guide and evaluation results into the docs.
+- Show separate Claude Code and Codex Quick try examples and explain how to check a release note against a Git diff.
+- Describe the Claude Code marketplace and validate both Claude Code manifests in CI.
+- Explain the older names in the evaluation records and update the current unit test count.
 
 ## 0.5.6 release candidate
 
