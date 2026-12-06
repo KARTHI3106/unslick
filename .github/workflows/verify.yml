@@ -17,3 +17,5 @@ jobs:
           python-version: "3.12"
       - run: python -m unittest discover -s tests
       - run: python scripts/build_plugins.py
+      - name: Validate the Claude Code plugin and marketplace
+        run: npm exec --yes --package=@anthropic-ai/claude-code@2.1.295 -- claude plugin validate .
