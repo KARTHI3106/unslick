@@ -14,7 +14,10 @@ Unslick edits AI-sounding drafts into natural prose. It cuts filler, inflated cl
 
 ## Evidence checks
 
-Unslick can check claims already in a draft against the sources you supply. For a release note, give it the relevant Git diff and any tests or deployment records. For a research draft, give it the passages that support the claims.
+A smoother sentence can make an overstatement sound more credible. For a wording-only edit, the draft is enough. When accuracy needs a pass too, give Unslick the sources behind the draft and ask for an evidence check. It can correct claims when the evidence supports a correction and flag what it can’t verify. Ask for findings only if you want to review them before changing the draft.
+
+- **Release notes, changelogs, and PR descriptions** — use a Git diff to check what changed and who it affects. Add test results or deployment records for claims about what passed or where the change is live.
+- **Research reports and summaries** — use cited passages or tables to check figures, restore missing caveats, and distinguish an observed change from a claim about what caused it.
 
 ### Check a release note against a Git diff
 
@@ -37,7 +40,7 @@ A Git diff shows what changed in the code. Give Unslick the draft release note a
  }
 ```
 
-The line marked `-` is the old rule. The lines marked `+` are the new rule. Before 2.7, the function returned zero automatic retries. In 2.7, the new `if` line keeps that behavior for uploads over 50 MB. That exception is why “all failed uploads” is too broad.
+The line marked `-` is the old rule. The lines marked `+` are the new rule. Before 2.7, the function returned zero automatic retries. In 2.7, the new `if` line keeps that behavior for uploads over 50 MB. In this app, zero automatic retries means the operator retries manually. That exception is why “all failed uploads” is too broad.
 
 **Unslick**
 
@@ -45,7 +48,7 @@ The line marked `-` is the old rule. The lines marked `+` are the new rule. Befo
 
 The diff supports the corrected retry limit. The test excerpt shows what should happen at 50 MB and 51 MB. A test result would be needed to say those tests passed, and a rollout record would be needed to say where the change is live. [Full example with test excerpt](examples/upload-retries.md) · [Recorded rewrite and evidence note](evals/comparison/candidate.md#h05)
 
-The same workflow can turn “SMS reminders caused the rate to fall” into a description of what a before-and-after study observed, with the study’s limitations and citations intact. Ask for a check alone if you want findings before editing. [Worked research example](docs/usage.md#check-research-claims-against-your-sources)
+The same workflow can turn “SMS reminders caused the rate to fall” into a description of what a before-and-after study observed, with the study’s limitations and citations intact. [Worked research example](docs/usage.md#check-research-claims-against-your-sources)
 
 ## Install
 
