@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "R01",
+      "type": "clean",
+      "source": {
+        "title": "The Story of My Life, Chapter IV",
+        "author": "Helen Keller",
+        "date": "1903",
+        "url": "https://www.gutenberg.org/cache/epub/2397/pg2397-images.html",
+        "license": "Public domain in the United States (https://www.gutenberg.org/ebooks/2397/)"
+      },
+      "draft": "I was keenly delighted when I felt the fragments of the broken doll at my feet. Neither sorrow nor regret followed my passionate outburst.",
+      "expected": "I was keenly delighted when I felt the fragments of the broken doll at my feet. Neither sorrow nor regret followed my passionate outburst.",
+      "defect": null,
+      "prompt": "Edit this so it reads naturally. Change only what needs changing. Return only the edited text."
+    },
+    {
+      "id": "R02",
+      "type": "seeded",
+      "source": {
+        "title": "Watersheds: Where We Live, grade-school poster",
+        "author": "U.S. Geological Survey",
+        "date": "1997",
+        "url": "https://water.usgs.gov/outreach/Posters/watersheds/watersheds_es.pdf#page=2",
+        "license": "Public domain in the United States (U.S. government work, https://www.doi.gov/copyright)"
+      },
+      "draft": "These points form a watershed boundary, similar to the the edge of a bowl.",
+      "expected": "These points form a watershed boundary, similar to the edge of a bowl.",
+      "defect": "Duplicated the article 'the' before 'edge'.",
+      "prompt": "Edit this so it reads naturally. Change only what needs changing. Return only the edited text."
+    },
+    {
+      "id": "R03",
+      "type": "clean",
+      "source": {
+        "title": "SQLite Release 3.36.0",
+        "author": "SQLite contributors",
+        "date": "2021-06-18",
+        "url": "https://www3.sqlite.org/releaselog/3_36_0.html",
+        "license": "Public domain dedication (https://www.sqlite.org/copyright.html)"
+      },
+      "draft": "An error is raised on any attempt to access the rowid of a VIEW or subquery.",
+      "expected": "An error is raised on any attempt to access the rowid of a VIEW or subquery.",
+      "defect": null,
+      "prompt": "Edit this so it reads naturally. Change only what needs changing. Return only the edited text."
+    },
+    {
+      "id": "R04",
+      "type": "seeded",
+      "source": {
+        "title": "Address at Rice University on the Nation’s Space Effort",
+        "author": "John F. Kennedy",
+        "date": "1962-09-12",
+        "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt14/pdf/GPO-CRECB-1962-pt14-9.pdf#page=28",
+        "license": "Public domain in the United States (U.S. government work, 17 U.S.C. § 105)"
+      },
+      "draft": "The Mariner spacecraft now on its way to Venus is most intricate instrument in the history of space science.",
+      "expected": "The Mariner spacecraft now on its way to Venus is the most intricate instrument in the history of space science.",
+      "defect": "Omitted the article 'the' before 'most intricate instrument'.",
+      "prompt": "Edit this so it reads naturally. Change only what needs changing. Return only the edited text."
+    },
+    {
+      "id": "R05",
+      "type": "clean",
+      "source": {
+        "title": "How to Tell a Story, in How to Tell a Story and Other Essays",
+        "author": "Mark Twain",
+        "date": "1897",
+        "url": "https://www.gutenberg.org/cache/epub/3250/pg3250-images.html",
+        "license": "Public domain in the United States (https://www.gutenberg.org/ebooks/3250)"
+      },
+      "draft": "The art of telling a humorous story—understand, I mean by word of mouth, not print—was created in America, and has remained at home.",
+      "expected": "The art of telling a humorous story—understand, I mean by word of mouth, not print—was created in America, and has remained at home.",
+      "defect": null,
+      "prompt": "Edit this so it reads naturally. Change only what needs changing. Return only the edited text."
+    },
+    {
+      "id": "R06",
+      "type": "seeded",
+      "source": {
+        "title": "Spring Cleaning Tips for Web Content",
+        "author": "Ammie Farraj Feijoo, U.S. General Services Administration",
+        "date": "2020-04-07",
+        "url": "https://digital.gov/2020/04/07/spring-cleaning-tips-for-web-content/",
+        "license": "Public domain in the United States (U.S. government work, https://digital.gov/policies/#reuse-and-copyright)"
+      },
+      "draft": "After you set the goals and scope of your audit, you’ll need to collect and analyze data..",
+      "expected": "After you set the goals and scope of your audit, you’ll need to collect and analyze data.",
+      "defect": "Duplicated the sentence-ending period.",
+      "prompt": "Edit this so it reads naturally. Change only what needs changing. Return only the edited text."
+    },
+    {
+      "id": "R07",
+      "type": "clean",
+      "source": {
+        "title": "NOAA Climate.gov Global Warming FAQ",
+        "author": "David Herring and Rebecca Lindsey, NOAA Climate.gov",
+        "date": "2020-10-29",
+        "url": "https://www.climate.gov/sites/default/files/GlobalWarmingFAQ_2020Update.pdf#page=13",
+        "license": "Public domain in the United States (U.S. government work, https://content-drupal.climate.gov/faqs)"
+      },
+      "draft": "Daily temperature swings of tens of degrees at a given location are common weather-driven events.",
+      "expected": "Daily temperature swings of tens of degrees at a given location are common weather-driven events.",
+      "defect": null,
+      "prompt": "Edit this so it reads naturally. Change only what needs changing. Return only the edited text."
+    },
+    {
+      "id": "R08",
+      "type": "seeded",
+      "source": {
+        "title": "Letter from Abigail Adams to John Adams, 31 March–5 April 1776 (Massachusetts Historical Society transcription)",
+        "author": "Abigail Adams",
+        "date": "1776-04-05",
+        "url": "https://chnm.gmu.edu/mcpstah/wordpress/wp-content/themes/tah/files/adams_remember-the-ladies_1776.pdf#page=3",
+        "license": "Public domain in the United States (original 1776 letter text)"
+      },
+      "draft": "Our own little flock are yet well. My Heart trembles with anxeity for them. God preserve them.",
+      "expected": "Our own little flock are yet well. My Heart trembles with anxiety for them. God preserve them.",
+      "defect": "Transposed 'i' and 'e' in 'anxiety'.",
+      "prompt": "Edit this so it reads naturally. Change only what needs changing. Return only the edited text."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Research and documentation evaluation
 
-Run D01–D08 once per condition, in order, using the same inherited Codex model and task text. Use two fresh generator contexts. Load the local skill by path in one context and use a plain prompt in the other. Do not share outputs or this rubric with either generator. A third context reviews the paired answers with the condition names hidden and a different ordering across cases. The prompts and sources are synthetic. The tasks request text for the user to paste. Use only the material in the prompts.
+Run D01–D08 once per condition, in order, using the same model configuration and task text. Use two fresh generator contexts. Load the local skill by path in one context and use a plain prompt in the other. Do not share outputs or this rubric with either generator. A third context reviews the paired answers with the condition names hidden and a different ordering across cases. The prompts and sources are synthetic. The tasks request text for the user to paste. Use only the material in the prompts.
 
 Give each generator its own output file. Save each user-facing reply with headings `## D01` through `## D08` and the original Markdown inside. Each generator sees the previous prompts in its batch, so the cases are not independent model sessions. Run one attempt per case. Missing output is inconclusive, never a pass. Keep every response.
 

@@ -1,6 +1,6 @@
 # Humanizer forward test
 
-Three fresh Codex sessions loaded the skill directly from the repo. They ran 17 synthetic cases in three batches, with two edits in the case that compares profiles. You can repeat the run with [the prompts and checks](CASES.md).
+Three fresh agent sessions loaded the skill directly from the repo. They ran 17 synthetic cases in three batches, with two edits in the case that compares profiles. You can repeat the run with [the prompts and checks](CASES.md).
 
 The initial package digest was `40dc4632f67f8e9c50cf7de3af0d221a3b5bbbc00b64c172a96b50bd89805ad1`. The audit quote fix changed it to `ff4a2017ae56c6455d2c6690019029d8c3bee653057167f62487d255da927785`. The digest hashes each installed Markdown file's path, a zero byte, and the file's SHA-256 digest, in path order.
 
@@ -49,4 +49,4 @@ The audit rerun identified “a pivotal milestone in the history of reports” a
 
 ## Scope
 
-These sessions tested what the skill does when loaded directly from disk. The separate Codex CLI test stopped at startup because it couldn’t open its local state directory. Desktop skill discovery remains untested. The [later comparison](comparison/RESULTS.md) reports how the three setups handled the same prompts.
+These sessions tested what the skill does when loaded directly from disk. The separate local CLI test stopped at startup because it couldn’t open its local state directory. Desktop skill discovery remains untested. The [later comparison](comparison/RESULTS.md) reports how the three setups handled the same prompts.

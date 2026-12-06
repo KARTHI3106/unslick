@@ -1,12 +1,12 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-  "name": "plainspoken-skills",
+  "name": "unslick-skills",
   "owner": {
     "name": "KARTHI3106"
   },
   "plugins": [
     {
-      "name": "plainspoken",
+      "name": "unslick",
       "source": "./",
       "description": "Edit AI-sounding prose, audit a draft, match a voice, or check research and release claims against evidence."
     }

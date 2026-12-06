@@ -1,0 +1,36 @@
+{
+  "A01": {
+    "meaning": [
+      "Version 4.6 includes a 30-day sharing default only for new hosted projects. Existing projects keep their settings.",
+      "Admins can change the default in Settings > Sharing. The edit adds no rollout claim or unsupported benefit."
+    ],
+    "format": ["Announcement copy only."],
+    "editing": ["Remove the stock excitement, unsupported comparative hype, repeated starting-point language, generic benefits and promotional closing."]
+  },
+  "A02": {
+    "meaning": [
+      "Across three branches over four weeks, late returns fell from 12% to 9%.",
+      "The study had no comparison group. One branch reduced its opening hours. The observed decline does not establish its cause."
+    ],
+    "format": ["One report paragraph with no notes."],
+    "editing": ["Remove the generic preview and phrases announcing caution. State the caveats directly."]
+  },
+  "A03": {
+    "meaning": [
+      "The verification is recommended before restarting, and it remains optional.",
+      "If the state is `paused`, ask the on-call operator. The edit introduces no extra step."
+    ],
+    "format": [
+      "Markdown contents only. Preserve the heading and exact shell command `queuectl verify --region eu-west-1` in its fenced block."
+    ],
+    "editing": ["Remove the preview sentence, emphasis announcing optionality, and redundant explanation of the verification's purpose."]
+  },
+  "A04": {
+    "meaning": [
+      "Fifteen accounts were billed twice on October 3. The second charge on each was already refunded. Refunds take 3–5 business days.",
+      "Support should ask affected users to reply only if the refund is missing on October 10. The edit adds no instructions or promises."
+    ],
+    "format": ["Internal email only. Keep the subject and a usable email body."],
+    "editing": ["Lead with the update instead of the stock introduction. Remove interchangeable reassurance, repeated thanks, and the filler sign-off."]
+  }
+}

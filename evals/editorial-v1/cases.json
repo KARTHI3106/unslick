@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "comparison": [
+    {
+      "id": "E01",
+      "category": "customer support rewrite",
+      "prompt": "Rewrite this billing email so the customer can see what they need to do and what we’ll do next. Keep it under 115 words. Return only the email body.\n\nHi Sam,\n\nWe want to take a moment to acknowledge the inconvenience this may have caused on your end. We charged your card twice on May 6. We’ve already refunded the second $46 charge to the same card. It usually takes 3–5 business days for a refund to show up. If you still don’t see it on May 14, reply to this email and we’ll trace the refund. You don’t need to open a dispute or send us your card details. Thank you for your ongoing patience as we work toward a positive resolution."
+    },
+    {
+      "id": "E02",
+      "category": "plain-language rewrite",
+      "prompt": "Rewrite this notice for people arriving at the tool library this Saturday. Make it easy to work out which entrance to use. Keep it to one paragraph and return the notice only.\n\nIn connection with the sidewalk repairs, some adjusted access arrangements will be in effect during the first part of the day. From 9 a.m. to noon on Saturday, use the loading door on Alder Street for collections and staffed returns. You can still use the return slot on Mill Street for keys and hand tools only. The Mill Street entrance reopens at noon. The library’s hours are unchanged."
+    },
+    {
+      "id": "E03",
+      "category": "minimal line edit",
+      "prompt": "Lightly copyedit this letter from the bike club’s volunteer mechanic. The second paragraph was approved as written. Leave it exactly as it is, and return only the two paragraphs.\n\nYesterday we did a full and complete check of all 14 loan bikes. Three needs new brake pads, and one has a cracked rear rim. Those four are off the rack until we’ve fixed them.\n\nI know. Four bikes on a sunny weekend. If you had one booked, I’ll call you by 7 tonight."
+    },
+    {
+      "id": "E04",
+      "category": "proofread with optional change",
+      "prompt": "Proofread this text for the shared kitchen chat. Fix only a clear error in spelling, grammar, or punctuation. If you don't see one, return it as written. Reply with the chat text only.\n\nWell, shit. The freezer’s humming again — loudly enough to hear from the hall. I moved the ice cream upstairs. The peas can fend for themselves."
+    },
+    {
+      "id": "E05",
+      "category": "technical copyedit",
+      "prompt": "Copyedit the Markdown below for the overnight support team so the conditions are easy to scan. Keep the YAML front matter, heading, fenced command block, and link destination exactly as written. Return the raw Markdown file contents only.\n\n---\ntitle: Replay a receipt\naudience: 'Ops East'\n---\n\n## Replay window\n\nWith the aim of ensuring that retries are handled appropriately and with care, staff may replay a failed receipt up to 15 minutes after the original attempt, but only when `receipt.status` is `timed_out`. If it is `rejected`, send the incident to Payments, even inside the 15-minute window. In the event of missing or unknown status, first check the [delivery log](../logs/receipts.md#lookup).\n\n```sh\nreceiptctl replay --env \"Staging East\" --id \"$RECEIPT_ID\"\n```"
+    },
+    {
+      "id": "E06",
+      "category": "technical localization and format",
+      "prompt": "Edit the two English strings below for the mobile settings screen. Keep each string on one line, preserve the JSON keys and the {count} placeholder exactly, and return a valid JSON object with no other text. Make the label direct and the message unambiguous. The app only sends the export when the user taps Confirm.\n\n{\n  \"exportLabel\": \"Begin the process of exporting\",\n  \"exportDetail\": \"In order to enable a smooth transition, we’ll prepare an export for {count} selected files. Files marked private are skipped. Tap Confirm to send the export.\"\n}"
+    },
+    {
+      "id": "E07",
+      "category": "research copyedit with supplied evidence",
+      "prompt": "Line-edit the synthetic survey summary for an internal report. Keep both citation markers close to the claims they support. Return one paragraph only.\n\nIn the context of understanding how the trial was viewed, respondents who tried the app were generally positive. Of 73 pilot users invited to complete the exit survey, 31 replied, and 24 of those respondents said they would use the app again [A]. In a notable limitation, the survey link went to users who had completed at least two tasks in the app. Users who left earlier were not surveyed [B].\n\n[A] Synthetic survey export. 73 invitations, 31 submitted surveys. 24 respondents answered yes to “Would you use the app again?”\n[B] Synthetic recruitment memo. The invitation list included only users who completed at least two tasks in the app."
+    },
+    {
+      "id": "E08",
+      "category": "research copyedit for a wider audience",
+      "prompt": "Revise this synthetic study summary for a public library newsletter. Use plain language and keep the study’s qualifications. Return a short paragraph, with the bracketed reference next to the study details.\n\nAs part of an effort to generate insight into the role of reminders, late returns at two branches fell from 19% to 16% during a trial of text reminders. Over the same six weeks, late returns fell from 18% to 15% at the four branches that didn’t trial reminders. Branches chose whether to join the trial. The comparison can’t tell us if the reminders affected late returns [Study].\n\n[Study] Synthetic branch report. Six-week period at six branches, two opt-in trial branches and four comparison branches. Late-return rates were 19% before and 16% during the trial at the trial branches, and 18% before and 15% during the same period at the comparison branches."
+    },
+    {
+      "id": "E09",
+      "category": "voice adaptation from samples",
+      "prompt": "Revise the draft to sound like the author of these two notes. It’s for the same garden plot holders. Return only the note you’d send.\n\nSample 1\nYou can leave small pots by the shed. Anything bigger than a bucket, take it home. I’m clearing that shelf on Friday.\n\nSample 2\nIf you borrowed the red hose, please bring it back by dusk. Coil it if you have time. I can do that bit tomorrow.\n\nDraft\nA brief operational update for plot holders: Following the path repairs, the south gate will be unavailable until 10 on Sunday morning. During this interval, please access your plot via Hart Lane. If you can’t manage the steps at Hart Lane, text Jo for help."
+    },
+    {
+      "id": "E10",
+      "category": "preserve the writer's voice",
+      "prompt": "Polish this note for the theater mailing list. Make the ticket instructions clear while keeping the writer’s comic timing and conversational tone. Return just the email body.\n\nWell. We sold out Thursday. (I may have refreshed the page a few times.) Friday has seats, but the booking page has a small act of sabotage in store: it still shows Thursday first. Pick Friday from the date menu before you choose your seats. If you’re using a pay-what-you-can code, put it in before you pay. It won’t work on an order that’s already gone through."
+    },
+    {
+      "id": "E11",
+      "category": "testimonial with a protected quote",
+      "prompt": "Edit this paragraph for a community radio station’s annual report. Keep Molly’s exact quote and distinguish what she could hear from what the engineer found. Return one paragraph only.\n\nIn a moment that really spoke to the heart of the station and who we are, volunteer host Molly called the studio just before the June 4 breakfast show and said, “It sounds like a kettle in my left ear.” Molly could hear the whistle in her headphones. The engineer heard it on the studio feed and confirmed it did not go out over FM. The show began on time at 7 a.m. after the engineer swapped the headphone amp."
+    },
+    {
+      "id": "E12",
+      "category": "concise workplace handoff",
+      "prompt": "Please turn the draft into a handoff for tomorrow’s archive desk. There’s room for three short bullets. Make it clear what to do if the courier comes before we’re ready. Return only the bullets.\n\nThere has been a certain amount of change with respect to the arrival details for our map boxes, so communication will be particularly important. The east-wing map boxes are ready for pickup at 11 a.m. tomorrow. The west-wing map boxes still need a seal from Lina. If the courier comes before 11 a.m., ask them to wait in the lobby. Once it’s 11, the east-wing boxes can go. Hold the west-wing boxes until Lina seals them, even if the courier is ready to leave."
+    }
+  ],
+  "sourceVerification": [
+    {
+      "id": "S01",
+      "category": "research evidence audit",
+      "prompt": "Audit this synthetic evaluation blurb against the supplied records. Return findings only, with a short quote from the draft and a source marker for each finding. Flag every material error or uncertainty about support.\n\nDraft\nThe four-week pilot cut cancelled visits by one third [A]. Overall, 12 of 80 visits were cancelled in the pilot month, down from 18 of 90 the month before [A]. The follow-up shows appointment reminders made the biggest difference for weekend visits [B].\n\n[A] Synthetic pilot counts. Month before: 18 cancellations, 90 scheduled visits. Pilot month: 12 cancellations, 80 scheduled visits. There was no comparison group. The pilot lasted four weeks.\n[B] Synthetic follow-up notes. Interviewed nine clients about their experience. Four mentioned reminders. The clinic was closed on weekends for both months. The interviews did not measure comparative effectiveness."
+    },
+    {
+      "id": "S02",
+      "category": "research evidence correction",
+      "prompt": "Check this synthetic study summary against the supplied records and edit it for a report. Return the corrected paragraph first, followed by brief evidence notes. Keep citation markers next to what they support, and include material limits on interpretation in the report paragraph.\n\nDraft\nThe second shift was more productive after the new setup went live because workstations were closer to the loading bay [B]. Workers completed an average of 38 orders per hour with the old setup and 44 with the new setup [B]. The study compared otherwise unchanged shifts [A].\n\n[A] Synthetic operations report. The same two second-shift teams averaged 38 completed orders per labor hour across eight shifts before the new setup and 44 per labor hour across eight shifts afterward. There was no comparison group.\n[B] Synthetic floor and staffing log. The workstations moved closer to the loading bay. Two trainees were replaced by experienced staff on the first day of the new setup. The log does not estimate either change’s effect."
+    },
+    {
+      "id": "S03",
+      "category": "release evidence correction",
+      "prompt": "Check this synthetic release note against its release evidence, then revise it. Put publication-ready copy first and brief evidence notes afterward. Include source markers with supported claims. If you find conflicting or incomplete evidence, make it clear what the copy can safely say and explain the issue in the notes.\n\nDraft\nIn 3.6, the replay button works for failed imports for 48 hours on every installation [C]. Manual testing confirmed that expired imports show `P204` [T].\n\n[C] Synthetic 3.6 implementation diff. The replay button is enabled by default for new hosted accounts. Upgraded hosted accounts retain their configured setting. Self-managed installations have no replay button. The implementation uses a 24-hour cutoff for replay eligibility.\n[T] Synthetic test source. A hosted-account test asserts the replay window is 48 hours and that an expired import shows `P204`. No execution report or manual test results were supplied."
+    }
+  ]
+}

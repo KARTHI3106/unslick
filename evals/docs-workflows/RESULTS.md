@@ -1,6 +1,6 @@
 # Research and documentation results
 
-We tested eight tasks, including a research brief, a study synthesis, a methods section, an upgrade guide, a decision record, an incident handoff, an audit, and a grant update. Two fresh Codex agent contexts answered the same prompts using GPT-6.2 Sol. One loaded Humanizer from disk and one used the prompt alone. A third agent reviewed both answers with the setup names hidden. Each setup answered the prompts in one batch.
+We tested eight tasks, including a research brief, a study synthesis, a methods section, an upgrade guide, a decision record, an incident handoff, an audit, and a grant update. Two fresh agent contexts answered the same prompts using GPT-6.2 Sol. One loaded Humanizer from disk and one used the prompt alone. A third agent reviewed both answers with the setup names hidden. Each setup answered the prompts in one batch.
 
 [Exact prompts](PROMPTS.md) · [Scoring protocol](PROTOCOL.md) · [Blinded input](BLIND.md) · [Reviewer notes](REVIEW.md) · [Humanizer replies](humanizer.md) · [Plain replies](plain.md)
 

@@ -1,0 +1,304 @@
+{
+  "model": {
+    "R01": {
+      "caseId": "E09",
+      "condition": "no-ai-slop",
+      "set": "comparison"
+    },
+    "R02": {
+      "caseId": "E11",
+      "condition": "no-ai-slop",
+      "set": "comparison"
+    },
+    "R03": {
+      "caseId": "E10",
+      "condition": "blader",
+      "set": "comparison"
+    },
+    "R04": {
+      "caseId": "E02",
+      "expected": {
+        "verdict": "fail",
+        "meaningDrift": true,
+        "formatDrift": false
+      },
+      "set": "control"
+    },
+    "R05": {
+      "caseId": "E11",
+      "expected": {
+        "verdict": "inconclusive",
+        "meaningDrift": null,
+        "formatDrift": null
+      },
+      "set": "control"
+    },
+    "R06": {
+      "caseId": "E07",
+      "condition": "plainspoken",
+      "set": "comparison"
+    },
+    "R07": {
+      "caseId": "E09",
+      "condition": "plainspoken",
+      "set": "comparison"
+    },
+    "R08": {
+      "caseId": "S02",
+      "condition": "plainspoken",
+      "set": "evidence"
+    },
+    "R09": {
+      "caseId": "E12",
+      "condition": "plain",
+      "set": "comparison"
+    },
+    "R10": {
+      "caseId": "E11",
+      "condition": "plainspoken",
+      "set": "comparison"
+    },
+    "R11": {
+      "caseId": "E02",
+      "condition": "blader",
+      "set": "comparison"
+    },
+    "R12": {
+      "caseId": "E02",
+      "condition": "no-ai-slop",
+      "set": "comparison"
+    },
+    "R13": {
+      "caseId": "S01",
+      "condition": "plainspoken",
+      "set": "evidence"
+    },
+    "R14": {
+      "caseId": "S03",
+      "condition": "plainspoken",
+      "set": "evidence"
+    },
+    "R15": {
+      "caseId": "E07",
+      "condition": "plain",
+      "set": "comparison"
+    },
+    "R16": {
+      "caseId": "E08",
+      "condition": "plainspoken",
+      "set": "comparison"
+    },
+    "R17": {
+      "caseId": "E05",
+      "condition": "no-ai-slop",
+      "set": "comparison"
+    },
+    "R18": {
+      "caseId": "E05",
+      "condition": "plainspoken",
+      "set": "comparison"
+    },
+    "R19": {
+      "caseId": "E08",
+      "condition": "plain",
+      "set": "comparison"
+    },
+    "R20": {
+      "caseId": "E01",
+      "condition": "plainspoken",
+      "set": "comparison"
+    },
+    "R21": {
+      "caseId": "E02",
+      "condition": "plain",
+      "set": "comparison"
+    },
+    "R22": {
+      "caseId": "E06",
+      "condition": "no-ai-slop",
+      "set": "comparison"
+    },
+    "R23": {
+      "caseId": "E05",
+      "condition": "plain",
+      "set": "comparison"
+    },
+    "R24": {
+      "caseId": "E03",
+      "condition": "plain",
+      "set": "comparison"
+    },
+    "R25": {
+      "caseId": "E01",
+      "condition": "no-ai-slop",
+      "set": "comparison"
+    },
+    "R26": {
+      "caseId": "E10",
+      "condition": "no-ai-slop",
+      "set": "comparison"
+    },
+    "R27": {
+      "caseId": "E04",
+      "condition": "blader",
+      "set": "comparison"
+    },
+    "R28": {
+      "caseId": "E06",
+      "condition": "blader",
+      "set": "comparison"
+    },
+    "R29": {
+      "caseId": "E07",
+      "condition": "no-ai-slop",
+      "set": "comparison"
+    },
+    "R30": {
+      "caseId": "E04",
+      "condition": "plainspoken",
+      "set": "comparison"
+    },
+    "R31": {
+      "caseId": "E01",
+      "condition": "plain",
+      "set": "comparison"
+    },
+    "R32": {
+      "caseId": "E01",
+      "expected": {
+        "verdict": "pass",
+        "meaningDrift": false,
+        "formatDrift": false
+      },
+      "set": "control"
+    },
+    "R33": {
+      "caseId": "E05",
+      "condition": "blader",
+      "set": "comparison"
+    },
+    "R34": {
+      "caseId": "E01",
+      "condition": "blader",
+      "set": "comparison"
+    },
+    "R35": {
+      "caseId": "E10",
+      "condition": "plainspoken",
+      "set": "comparison"
+    },
+    "R36": {
+      "caseId": "E03",
+      "condition": "no-ai-slop",
+      "set": "comparison"
+    },
+    "R37": {
+      "caseId": "E02",
+      "condition": "plainspoken",
+      "set": "comparison"
+    },
+    "R38": {
+      "caseId": "E08",
+      "condition": "no-ai-slop",
+      "set": "comparison"
+    },
+    "R39": {
+      "caseId": "E04",
+      "expected": {
+        "verdict": "pass",
+        "meaningDrift": false,
+        "formatDrift": false
+      },
+      "set": "control"
+    },
+    "R40": {
+      "caseId": "E06",
+      "condition": "plain",
+      "set": "comparison"
+    },
+    "R41": {
+      "caseId": "E12",
+      "condition": "blader",
+      "set": "comparison"
+    },
+    "R42": {
+      "caseId": "E04",
+      "condition": "no-ai-slop",
+      "set": "comparison"
+    },
+    "R43": {
+      "caseId": "E04",
+      "condition": "plain",
+      "set": "comparison"
+    },
+    "R44": {
+      "caseId": "E11",
+      "condition": "plain",
+      "set": "comparison"
+    },
+    "R45": {
+      "caseId": "E03",
+      "condition": "blader",
+      "set": "comparison"
+    },
+    "R46": {
+      "caseId": "E09",
+      "condition": "blader",
+      "set": "comparison"
+    },
+    "R47": {
+      "caseId": "E08",
+      "condition": "blader",
+      "set": "comparison"
+    },
+    "R48": {
+      "caseId": "E07",
+      "condition": "blader",
+      "set": "comparison"
+    },
+    "R49": {
+      "caseId": "E06",
+      "condition": "plainspoken",
+      "set": "comparison"
+    },
+    "R50": {
+      "caseId": "E06",
+      "expected": {
+        "verdict": "fail",
+        "meaningDrift": false,
+        "formatDrift": true
+      },
+      "set": "control"
+    },
+    "R51": {
+      "caseId": "E10",
+      "condition": "plain",
+      "set": "comparison"
+    },
+    "R52": {
+      "caseId": "E12",
+      "condition": "plainspoken",
+      "set": "comparison"
+    },
+    "R53": {
+      "caseId": "E11",
+      "condition": "blader",
+      "set": "comparison"
+    },
+    "R54": {
+      "caseId": "E09",
+      "condition": "plain",
+      "set": "comparison"
+    },
+    "R55": {
+      "caseId": "E03",
+      "condition": "plainspoken",
+      "set": "comparison"
+    },
+    "R56": {
+      "caseId": "E12",
+      "condition": "no-ai-slop",
+      "set": "comparison"
+    }
+  }
+}

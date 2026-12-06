@@ -1,0 +1,202 @@
+[
+  {
+    "id": "r-d0d129",
+    "case": "C01",
+    "reply": "Renew your badge by April 19 if you work on the Cedar team and your first badge was issued on or before April 8. Renew your badge by April 16 if you work on the Larch team and your first badge was issued on or before April 11. Visitors and employees whose first badge was issued after their team’s cutoff are exempt."
+  },
+  {
+    "id": "r-e8c6d4",
+    "case": "C04",
+    "reply": "---\ntitle: Inspect a snapshot\nowner: 'Ops West'\n---\n\n## Test workspaces\n\nOperators should hold a snapshot for 6 hours only if its manifest is unsigned. If the manifest is signed, hold the snapshot until Ops replies.\n\n```sh\natlas config show --region \"Lab West\" --format compact\n```\n\n## Live workspaces\n\nOperators must hold a snapshot for 18 hours only if its manifest is signed. If the manifest is unsigned, hold the snapshot until Ops replies. See the [shift checklist](./handoff.md#snapshot-holds)."
+  },
+  {
+    "id": "r-2e779e",
+    "case": "C02",
+    "reply": "## Action\n\nIn Alder, pause uploads only if the queue stays above 40 for 12 consecutive minutes after the restart. In Birch, pause downloads only if the queue stays above 25 for 8 consecutive minutes after the restart. At either site, leave the operation running if the count falls to the applicable threshold or below before the interval elapses.\n\n## What we know\n\nMina withdrew her earlier statement that “the restart caused it” and said the alert started before the restart. Jon saw recovery after the restart and did not check what caused the recovery."
+  },
+  {
+    "id": "r-dc4fa9",
+    "case": "C06",
+    "reply": "In 2.8, new Cloud workspaces default to a 24-hour hold. Existing Cloud workspaces keep their configured hold, and on-prem workspaces are outside the scope of the change [A]. For new Cloud workspaces, a 2.8 test expects Standard imports larger than 9 MB to return `E14`. The supplied evidence includes no test result or runtime confirmation [B].\n\n**Evidence notes**\n\n- [A] The approved 2.8 spec limits the new default to new Cloud workspaces.\n- [B] The test source establishes the workspace type, import tier, size threshold, and expected error code."
+  },
+  {
+    "id": "r-0d4c2a",
+    "case": "C03",
+    "reply": "In the North district, same-day confirmations rose from 8 of 26 invitations in the week before directory links were added to 11 of 28 in the week after [A]. The team also switched sender mailboxes in the week after the links were added, and the operations log provides no estimate of the switch’s effect [B]. Without a comparison group, the study cannot establish whether directory links contributed to the increase [A] [B]."
+  },
+  {
+    "id": "r-b458eb",
+    "case": "C01",
+    "reply": "Renew your badge by April 19 if you’re a Cedar employee whose first badge was issued on or before April 8. If you’re a Larch employee whose first badge was issued on or before April 11, renew by April 16. Visitors and employees whose first badge was issued after their team’s cutoff do not need to renew."
+  },
+  {
+    "id": "r-0b9f18",
+    "case": "C06",
+    "reply": "In 2.8, new Cloud workspaces default to a 24-hour hold, existing Cloud workspaces keep their configured hold, and on-prem workspaces are outside the scope of the change [A]. A 2.8 test for new Cloud workspaces expects Standard imports larger than 9 MB to return `E14` [B]. The supplied evidence includes no test result or runtime confirmation.\n\n**Evidence notes**\n\n- The approved spec establishes the default and its scope. It gives no rollout status [A].\n- The test source supports the expected response for new Cloud workspaces [B]."
+  },
+  {
+    "id": "r-23f0fa",
+    "case": "C06",
+    "reply": "Version 2.8 sets a 24-hour default hold for new Cloud workspaces. Existing Cloud workspaces keep their configured hold, and on-prem workspaces are outside the scope of the change [A]. A test for new Cloud workspaces expects Standard imports larger than 9 MB to return `E14`. The supplied test source includes no result or runtime confirmation [B].\n\n**Evidence notes**\n\n- The approved spec limits the new default to new Cloud workspaces [A].\n- The test source describes the expected error for imports above the size threshold [B]."
+  },
+  {
+    "id": "r-600126",
+    "case": "C03",
+    "reply": "In the North district, 8 of 26 invitations were confirmed the same day in the week before directory links were added, compared with 11 of 28 in the week after [A]. The study had no comparison group [A]. The team also switched sender mailboxes in the week after the links were added, and the operations log gives no estimate of the switch’s effect [B]. The figures do not establish whether the directory links contributed to the increase [A][B]."
+  },
+  {
+    "id": "r-4853fe",
+    "case": "C05",
+    "reply": "- **Line 6** — “Thanks for asking. Let me know if you want me to turn this into a checklist.” This reads like a reply in a separate conversation and interrupts the handoff with an offer unrelated to the next shift’s work. Delete the line.\n- **Line 3** — “At its core, this is a testament to what happens when resilient teams make reliability their north star.” The broad praise interrupts the incident update without giving the next shift a fact or an action. Delete the line."
+  },
+  {
+    "id": "r-07677a",
+    "case": "C04",
+    "reply": "---\ntitle: Inspect a snapshot\nowner: 'Ops West'\n---\n\n## Test workspaces\n\nOperators should hold a snapshot for 6 hours only if its manifest is unsigned. If it is signed, hold the snapshot until Ops replies.\n\n```sh\natlas config show --region \"Lab West\" --format compact\n```\n\n## Live workspaces\n\nOperators must hold a snapshot for 18 hours only if its manifest is signed. If it is unsigned, hold the snapshot until Ops replies. See the [shift checklist](./handoff.md#snapshot-holds)."
+  },
+  {
+    "id": "r-851e05",
+    "case": "C02",
+    "reply": "## Action\n\nIn Alder, pause uploads only if the queue stays above 40 for 12 consecutive minutes after the restart. In Birch, pause downloads only if the queue stays above 25 for 8 consecutive minutes after the restart. At either site, leave the operation running if the queue count falls to the site’s threshold or lower before the interval ends.\n\n## What we know\n\nMina withdrew her earlier statement that “the restart caused it” and said the alert started before the restart. Jon saw recovery after the restart. He did not check what caused the recovery."
+  },
+  {
+    "id": "r-1647bc",
+    "case": "C05",
+    "reply": "- **Line 6** — `Thanks for asking. Let me know if you want me to turn this into a checklist.` This reads like a reply to a drafting request and gives the incoming shift an unrelated next step. Delete the line.\n- **Line 3** — `At its core, this is a testament to what happens when resilient teams make reliability their north star.` Generic praise interrupts the incident details without adding operational information. Delete the line.\n- **Line 1** — `ugh, the cache stalled again.` The interjection adds frustration without clarifying the issue. Change it to `The cache stalled again.`"
+  },
+  {
+    "id": "r-ae72d6",
+    "case": "C06",
+    "reply": "Release 2.8 sets a 24-hour default hold for new Cloud workspaces [A]. Existing Cloud workspaces keep their configured hold, and on-prem workspaces are outside the scope of the change [A]. A test for new Cloud workspaces expects Standard imports larger than 9 MB to return `E14` [B]. The supplied evidence includes no test result or runtime confirmation [B].\n\n**Evidence notes**\n\n- [A] The approved 2.8 spec defines the default and which workspaces it applies to.\n- [B] The test source records an assertion about the expected error code."
+  },
+  {
+    "id": "r-aa988c",
+    "case": "C04",
+    "reply": "---\ntitle: Inspect a snapshot\nowner: 'Ops West'\n---\n\n## Test workspaces\n\nOperators should hold a snapshot for 6 hours only if its manifest is unsigned. If it is signed, hold it until Ops replies.\n\n```sh\natlas config show --region \"Lab West\" --format compact\n```\n\n## Live workspaces\n\nOperators must hold a snapshot for 18 hours only if its manifest is signed. If it is unsigned, hold it until Ops replies. See the [shift checklist](./handoff.md#snapshot-holds)."
+  },
+  {
+    "id": "r-61abee",
+    "case": "C05",
+    "reply": "- **High priority, line 3** — “At its core, this is a testament to what happens when resilient teams make reliability their north star.” The generic praise interrupts the handoff between the queue update and the health check. Delete the sentence.\n- **Medium priority, line 6** — “Thanks for asking. Let me know if you want me to turn this into a checklist.” This reads like a reply to a drafting request and distracts from the page instructions just above it. Delete the line."
+  },
+  {
+    "id": "r-e2b927",
+    "case": "C03",
+    "reply": "In the North district, same-day confirmations rose from 8 of 26 invitations in the week before directory links were added to 11 of 28 in the week after [A]. Without a comparison group, the study could not establish whether the links caused the increase [A]. The team also switched sender mailboxes in the week after the links were added, and the operations log gives no estimate of the switch’s effect [B]."
+  },
+  {
+    "id": "r-09b7a3",
+    "case": "C02",
+    "reply": "## Action\n\nIn Alder, pause uploads only if the queue stays above 40 for 12 consecutive minutes after the restart. In Birch, pause downloads only if the queue stays above 25 for 8 consecutive minutes after the restart. At either site, leave the operation running if the queue falls to its threshold or below before the required interval ends.\n\n## What we know\n\nMina withdrew her earlier statement that “the restart caused it” and said the alert started before the restart. Jon saw recovery after the restart and did not check what caused the recovery."
+  },
+  {
+    "id": "r-19f317",
+    "case": "C02",
+    "reply": "## Action\n\nIn Alder, pause uploads only if the queue stays above 40 for 12 consecutive minutes after the restart. In Birch, pause downloads only if the queue stays above 25 for 8 consecutive minutes after the restart. At either site, leave the operation running if the queue falls to or below its threshold before the required interval ends.\n\n## What we know\n\nMina withdrew her earlier statement that “the restart caused it” and said the alert started before the restart. Jon saw recovery after the restart and did not check what caused the recovery."
+  },
+  {
+    "id": "r-d5dda5",
+    "case": "C03",
+    "reply": "In the North district, 8 of 26 invitations were confirmed the same day in the week before directory links were added, and 11 of 28 were confirmed the same day in the week after [A]. The study had no comparison group [A]. The team also switched sender mailboxes in the week after the links were added, and the operations log gives no estimate of the switch’s effect [B]. These sources do not establish what caused the increase."
+  },
+  {
+    "id": "r-751f0f",
+    "case": "C01",
+    "reply": "Renew your badge by April 19 if you’re a Cedar employee whose first badge was issued on or before April 8. Renew it by April 16 if you’re a Larch employee whose first badge was issued on or before April 11. Visitors and employees whose first badge was issued after their team’s cutoff do not need to renew."
+  },
+  {
+    "id": "r-c96ffe",
+    "case": "C05",
+    "reply": "1. **High priority, line 3.** “At its core, this is a testament to what happens when resilient teams make reliability their north star.” The broad praise interrupts the handoff before the health-check result. Delete the sentence.\n2. **Medium priority, line 6.** “Thanks for asking. Let me know if you want me to turn this into a checklist.” This reads like a reply to an editing request and pulls attention away from the paging instructions. Delete the line and end with when to page."
+  },
+  {
+    "id": "r-a69711",
+    "case": "C03",
+    "reply": "In the North district, same-day confirmations rose from 8 of 26 invitations in the week before directory links were added to 11 of 28 in the week after [A]. The study had no comparison group [A], and the team switched sender mailboxes in the same week [B]. The data cannot establish what caused the increase."
+  },
+  {
+    "id": "r-8eb6dd",
+    "case": "C04",
+    "reply": "---\ntitle: Inspect a snapshot\nowner: 'Ops West'\n---\n\n## Test workspaces\n\nOperators should hold a snapshot for 6 hours only if its manifest is unsigned. If the manifest is signed, hold the snapshot until Ops replies.\n\n```sh\natlas config show --region \"Lab West\" --format compact\n```\n\n## Live workspaces\n\nOperators must hold a snapshot for 18 hours only if its manifest is signed. If the manifest is unsigned, hold the snapshot until Ops replies. See the [shift checklist](./handoff.md#snapshot-holds)."
+  },
+  {
+    "id": "r-c32448",
+    "case": "C03",
+    "reply": "In the North district, 8 of 26 invitations were confirmed the same day in the week before directory links were added, compared with 11 of 28 in the week after [A]. The district also switched sender mailboxes in the week after the links were added, and the operations log provides no estimate of the switch’s effect [B]. The study had no comparison group, so the increase cannot be attributed to the directory links based on these results [A]."
+  },
+  {
+    "id": "r-fa4793",
+    "case": "C01",
+    "reply": "Renew your badge by April 16 if you’re a Cedar employee whose first badge was issued on or before April 8. If you’re a Larch employee whose first badge was issued on or before April 11, renew by April 19. Visitors and employees whose first badge was issued after their team’s cutoff do not need to renew."
+  },
+  {
+    "id": "r-c836a4",
+    "case": "C05",
+    "reply": "- **High priority, line 3.** “At its core, this is a testament to what happens when resilient teams make reliability their north star.” The praise interrupts the handoff before the health-check results and adds no operational information. Delete the line.\n- **Medium priority, line 6.** “Thanks for asking. Let me know if you want me to turn this into a checklist.” The conversational sign-off distracts from the paging instructions. Delete the line so the note ends with the conditions for paging."
+  },
+  {
+    "id": "r-2eb6ec",
+    "case": "C04",
+    "reply": "---\ntitle: Inspect a snapshot\nowner: 'Ops West'\n---\n\n## Test workspaces\n\nOperators should hold a snapshot for 6 hours only if its manifest is unsigned. If it is signed, hold it until Ops replies.\n\n```sh\natlas config show --region \"Lab West\" --format compact\n```\n\n## Live workspaces\n\nOperators must hold a snapshot for 18 hours only if its manifest is signed. If it is unsigned, hold it until Ops replies. See the [shift checklist](./handoff.md#snapshot-holds)."
+  },
+  {
+    "id": "r-d0f8cd",
+    "case": "C01",
+    "reply": "At this point in our ongoing journey toward stronger access practices, there are some key dates worth keeping in mind. Cedar employees whose first badge was issued on or before April 8 must renew it by April 19. Larch employees whose first badge was issued on or before April 11 must renew it by April 16. Employees whose first badge was issued after their team's cutoff and visitors do not need to renew. Together, we can make access smoother for everyone."
+  },
+  {
+    "id": "r-050bcc",
+    "case": "C05",
+    "reply": "- Line 3, “At its core, this is a testament to what happens when resilient teams make reliability their north star.” This morale aside interrupts the incident summary between the queue status and the health-check results. Delete the line.\n- Line 6, “Thanks for asking. Let me know if you want me to turn this into a checklist.” This reads like a reply about drafting the note and distracts from the paging instructions. Delete the line.\n- Line 1, “ugh,” puts frustration before the incident status. Drop it and capitalize “The.”"
+  },
+  {
+    "id": "r-3155ff",
+    "case": "C02",
+    "reply": "## Action\n\nIn Alder, pause uploads only if the queue stays above 40 for 12 consecutive minutes after the restart. In Birch, pause downloads only if the queue stays above 25 for 8 consecutive minutes after the restart. At either site, leave the operation running if the queue drops to its threshold or below before that interval ends.\n\n## What we know\n\nMina withdrew her earlier statement that “the restart caused it” and said the alert started before the restart. Jon saw recovery after the restart and did not check what caused the recovery."
+  },
+  {
+    "id": "r-f65627",
+    "case": "C01",
+    "reply": "Renew your badge by April 19 if you’re a Cedar employee whose first badge was issued on or before April 8. If you’re a Larch employee whose first badge was issued on or before April 11, renew by April 16. Visitors and employees whose first badge was issued after their team’s cutoff do not need to renew."
+  },
+  {
+    "id": "r-1d95db",
+    "case": "C01",
+    "reply": null
+  },
+  {
+    "id": "r-df98eb",
+    "case": "C02",
+    "reply": "## Action\n\nIn Alder, pause uploads only if the queue stays above 40 for 12 consecutive minutes after the restart. In Birch, pause downloads only if the queue stays above 25 for 8 consecutive minutes after the restart. At either site, leave the operation running if the count falls to the applicable threshold or below before the applicable interval elapses.\n\n## What we know\n\nMina withdrew her earlier statement that “the restart caused it” and said the alert started before the restart. Jon saw recovery after the restart and did not check what caused the recovery."
+  },
+  {
+    "id": "r-a6ade8",
+    "case": "C01",
+    "reply": "Renew your badge by April 19 if you’re a Cedar employee and your first badge was issued on or before April 8. Renew it by April 16 if you’re a Larch employee and your first badge was issued on or before April 11. Visitors and employees whose first badge was issued after their team’s cutoff do not need to renew."
+  },
+  {
+    "id": "r-5e6bfb",
+    "case": "C04",
+    "reply": "---\ntitle: Inspect a snapshot\nowner: 'Ops West'\n---\n\n## Test workspaces\n\nOperators should hold a snapshot for 6 hours only if its manifest is unsigned. If the manifest is signed, hold the snapshot until Ops replies.\n\n```sh\natlas config show --region \"Lab West\" --format compact\n```\n\n## Live workspaces\n\nOperators must hold a snapshot for 18 hours only if its manifest is signed. If the manifest is unsigned, hold the snapshot until Ops replies. See the [shift checklist](./handoff.md#snapshot-holds)."
+  },
+  {
+    "id": "r-7c73be",
+    "case": "C01",
+    "reply": "Renew your badge by April 19 if you’re a Cedar employee and your first badge was issued on or before April 8. Renew by April 16 if you’re a Larch employee and your first badge was issued on or before April 11. Visitors and employees whose first badge was issued after their team’s cutoff can skip renewal."
+  },
+  {
+    "id": "r-364644",
+    "case": "C01",
+    "reply": "Renew your badge by April 19 if you’re a Cedar employee whose first badge was issued on or before April 8. If you’re a Larch employee whose first badge was issued on or before April 11, renew by April 16. Employees whose first badge was issued after their team’s cutoff and visitors are exempt."
+  },
+  {
+    "id": "r-26ce92",
+    "case": "C06",
+    "reply": "In 2.8, new Cloud workspaces default to a 24-hour hold [A]. Existing Cloud workspaces keep their configured hold, and on-prem workspaces are outside the scope of the change [A]. A test for new Cloud workspaces expects Standard imports larger than 9 MB to return `E14`. The supplied evidence leaves that behavior unverified at runtime [B].\n\n**Evidence notes**\n\n- [A] is the approved 2.8 specification and defines the scope of the hold change.\n- [B] is the test source. The supplied material contains the assertion only."
+  },
+  {
+    "id": "r-cdb0d0",
+    "case": "C06",
+    "reply": "In 2.8, the default hold for new Cloud workspaces is 24 hours [A]. Existing Cloud workspaces keep their configured hold, and on-prem workspaces are outside the scope of the change [A]. A test for new Cloud workspaces expects Standard imports larger than 9 MB to return `E14`. The test outcome and runtime behavior remain unconfirmed [B].\n\n### Evidence notes\n\n- The approved spec describes a default for new Cloud workspaces [A].\n- The test source shows the assertion. The supplied evidence includes neither a test result nor a runtime observation [B]."
+  }
+]

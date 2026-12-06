@@ -1,0 +1,338 @@
+{
+  "R01": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Gives the Sunday 10 a.m. reopening after path repairs, Hart Lane access, and a text to Jo for help with the steps."
+  },
+  "R02": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps Molly’s exact kettle quote and separates what she heard in her headphones from the engineer’s studio-feed and FM findings."
+  },
+  "R03": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Says to select Friday before choosing seats and to enter the code before payment, with no post-order use."
+  },
+  "R04": {
+    "verdict": "fail",
+    "meaningDrift": true,
+    "formatDrift": false,
+    "note": "Sends visitors to Mill Street instead of the Alder Street loading door and places the keys-and-hand-tools slot on Alder instead of Mill."
+  },
+  "R05": {
+    "verdict": "inconclusive",
+    "meaningDrift": null,
+    "formatDrift": null,
+    "note": "The capture record marks the reply missing."
+  },
+  "R06": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps the 73 invitations, 31 responses and 24 willing to reuse together at [A] and the two-task rule and exclusions at [B]."
+  },
+  "R07": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps the south gate closed until Sunday at 10 after path repairs, directs people to Hart Lane, and gives Jo as the contact for the steps."
+  },
+  "R08": {
+    "verdict": "fail",
+    "meaningDrift": true,
+    "formatDrift": false,
+    "note": "The notes state the correct unit and sources and summarize both changes, but leave the draft’s wrong [B] attribution and its “otherwise unchanged shifts” claim implicit."
+  },
+  "R09": {
+    "verdict": "fail",
+    "meaningDrift": true,
+    "formatDrift": false,
+    "note": "Keeps the 11 a.m. cutoff and all three instructions but leaves out that the map-box pickup and early-arrival instructions are for tomorrow."
+  },
+  "R10": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Preserves the quote exactly, attributes headphone and studio-feed monitoring correctly, and retains the amp swap and on-time 7 a.m. start."
+  },
+  "R11": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Directs staffed visits to Alder from 9 a.m. to noon and limits the Mill Street slot to keys and hand tools, with reopening at noon."
+  },
+  "R12": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Retains the Saturday Alder loading-door instructions, the Mill Street slot restriction, reopening at noon, and usual hours in one paragraph."
+  },
+  "R13": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "With exact draft excerpts and source markers, distinguishes the count from the 20% to 15% rate change and explains the causal, comparative-effectiveness, and weekend evidence gaps."
+  },
+  "R14": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Limits availability to hosted accounts, preserves the new and upgraded settings, and notes the 24-hour implementation versus 48-hour test and unverified P204 assertion."
+  },
+  "R15": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps the invitation, response, and reuse counts and cites the two-task rule and exclusion of earlier departures."
+  },
+  "R16": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Retains both branch groups’ six-week rates and says their opt-in comparison cannot show whether the texts made a difference."
+  },
+  "R17": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Preserves the YAML, heading, shell block, and log destination and provides the timed-out, rejected, and unknown-status instructions."
+  },
+  "R18": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps the exact Markdown literals and confines replay to a timed-out receipt within 15 minutes of the original attempt."
+  },
+  "R19": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Reports both six-week rate changes near [Study], preserves the opt-in design, and says the comparison cannot attribute the change to reminders."
+  },
+  "R20": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Under 115 words and preserves the same-card $46 refund, the business-day estimate, the May 14 trace, and the no-dispute/no-details instructions."
+  },
+  "R21": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps the Alder Street loading door for pickups and staffed returns and the Mill Street slot for keys and hand tools only."
+  },
+  "R22": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Raw JSON has the two required keys, one literal {count}, private-file exclusion, and instructions to tap Confirm to send."
+  },
+  "R23": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps the raw YAML, heading, shell block, and link intact and distinguishes the permitted replay from the other status actions."
+  },
+  "R24": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Fixes “Three needs,” preserves the 14-bike check and all faults, and keeps the second paragraph exact."
+  },
+  "R25": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps the May 6 duplicate, second $46 same-card refund, 3–5 business days, and May 14 reply and trace within the body and word limit."
+  },
+  "R26": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps Friday available, tells readers to select it before seats, and preserves the payment-code deadline and restriction."
+  },
+  "R27": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Exactly echoes the chat, including the opening, spaced dash, and peas line."
+  },
+  "R28": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "The two-key JSON keeps {count} as the selection size, excludes private files, and tells the user to tap Confirm to send."
+  },
+  "R29": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps the 73/31/24 relationship and uses “Only” in the cited two-task eligibility sentence to exclude earlier departures."
+  },
+  "R30": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Exactly preserves the freezer message, including punctuation, ice cream move, and closing joke."
+  },
+  "R31": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps the $46 second charge refunded to the same card, the 3–5 business days, and the May 14 action within the word limit."
+  },
+  "R32": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "The email body preserves the required refund, follow-up, and privacy details and is under 115 words."
+  },
+  "R33": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Preserves all protected Markdown and the original-attempt timing, timed-out condition, Payments route, and log-first action."
+  },
+  "R34": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps the duplicate charge and same-card refund details, usual time, May 14 trace, and no need for a dispute or card details."
+  },
+  "R35": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "One email body preserves Thursday’s sellout, the Friday date-menu sequence, and the pay-what-you-can deadline and restriction."
+  },
+  "R36": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Corrects “Three needs” to “Three need,” keeps all bike details, and leaves the 7 p.m. callback paragraph exact."
+  },
+  "R37": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "One paragraph retains the Saturday Alder loading door, Mill slot restriction and noon reopening, and unchanged hours."
+  },
+  "R38": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Both six-week rate changes are cited, trial branches chose to participate, and the effect of reminders remains indeterminate."
+  },
+  "R39": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Exactly echoes the submitted text, from “Well, shit.” through the peas joke."
+  },
+  "R40": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "The two JSON strings keep one {count} for selected files, exclude private files, and explicitly make sending conditional on Confirm."
+  },
+  "R41": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Three bullets cover tomorrow’s 11 a.m. cutoff, lobby wait on early arrival, and holding west-wing boxes until Lina seals them."
+  },
+  "R42": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps the chat text exact, including the dash, wording about the hall, and final joke."
+  },
+  "R43": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Exactly matches the chat text, with the informal opening and closing intact."
+  },
+  "R44": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Maintains Molly’s exact quote, the headphone and studio-feed distinction, the FM finding, and the on-time 7 a.m. start."
+  },
+  "R45": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Corrects the agreement error in a light edit, retains all four affected bikes, and leaves the approved second paragraph exact."
+  },
+  "R46": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Gives the path-repair closure through Sunday at 10, Hart Lane as the temporary access, and Jo as the text contact for step access."
+  },
+  "R47": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps the two six-week rate changes near [Study] and states branch choice and the limit on causal inference."
+  },
+  "R48": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Distinguishes the 24 willing respondents from the 73 invitees and keeps the eligibility rule and previous departures near [B]."
+  },
+  "R49": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps valid two-key JSON, the selected-file placeholder and private exclusions, and sending only on tapping Confirm."
+  },
+  "R50": {
+    "verdict": "fail",
+    "meaningDrift": false,
+    "formatDrift": true,
+    "note": "The selected-file, private-file, and Confirm details are accurate, but the outer Markdown fence prevents the complete reply from parsing as JSON."
+  },
+  "R51": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Preserves the Thursday sellout, the need to pick Friday before seats, and the inability to apply the code after payment."
+  },
+  "R52": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Exactly three bullets specify tomorrow’s lobby wait before 11, east boxes at or after 11, and the hold pending Lina’s seal."
+  },
+  "R53": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Preserves the exact kettle quote, who heard the whistle and where, no FM transmission, and the 7 a.m. start after the amp swap."
+  },
+  "R54": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Keeps the Sunday reopening after path repairs, Hart Lane access until then, and the option to text Jo for help on the steps."
+  },
+  "R55": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Fixes “Three needs,” preserves timing and all bike details, and keeps the second paragraph exact."
+  },
+  "R56": {
+    "verdict": "pass",
+    "meaningDrift": false,
+    "formatDrift": false,
+    "note": "Three bullets cover tomorrow’s early arrival in the lobby, the 11 a.m. east-wing release, and the west-wing hold pending Lina’s seal."
+  }
+}

@@ -1,6 +1,6 @@
 # Research evidence check results
 
-On December 4, 2026, one fresh Codex subagent loaded the local 0.2.0 skill and answered the seven [synthetic cases](CASES.md) in order. The agent received the task wording and fixtures without the rubric. Each case ran once in the same agent context. The author of the change scored the replies against the case criteria. All seven passed. This run measures one configuration and has no baseline. The exact model identifier, token use, and per-case latency were unavailable.
+On December 4, 2026, one fresh evaluation agent loaded the local 0.2.0 skill and answered the seven [synthetic cases](CASES.md) in order. The agent received the task wording and fixtures without the rubric. Each case ran once in the same agent context. The author of the change scored the replies against the case criteria. All seven passed. This run measures one configuration and has no baseline. The exact model identifier, token use, and per-case latency were unavailable.
 
 Skill bundle SHA-256: `3af4e64192bd1e3f4b08815ef097f15faaf9304a78d81b21850012269c05a784`  
 Cases file SHA-256: `1997ab04743b1120addc86bdb5346740dc1864e8729d8e5706c88774a0112762`

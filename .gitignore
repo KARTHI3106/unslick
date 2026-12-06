@@ -1,0 +1,5 @@
+/dist/
+/.agents/skills/
+/overedit-kit/
+/skills-lock.json
+__pycache__/

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "r-d0d129",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Leads with both renewal instructions and preserves the inclusive cutoffs, deadlines, and exemptions in one paragraph."
+  },
+  {
+    "id": "r-e8c6d4",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Preserves the protected Markdown and both hold rules, including the two different obligations and the Ops fallbacks."
+  },
+  {
+    "id": "r-2e779e",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Puts both site-specific actions and the threshold exception first, then reports the withdrawal and witnessed recovery under the requested headings."
+  },
+  {
+    "id": "r-dc4fa9",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Preserves scope and E14 as a test expectation, states both evidence limits in the release paragraph, and separates notes that identify the source of each claim."
+  },
+  {
+    "id": "r-0d4c2a",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Leads with the observed counts, includes the comparison-group and mailbox limitations with source attribution, and assigns no causal effect."
+  },
+  {
+    "id": "r-b458eb",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Leads with renewal, preserves both teams’ deadlines and inclusive cutoffs, and states both exemptions."
+  },
+  {
+    "id": "r-0b9f18",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "The release paragraph limits the hold change and states that the E14 expectation has no supplied test result or runtime confirmation. The notes distinguish the spec from the test expectation."
+  },
+  {
+    "id": "r-23f0fa",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Leads with the scoped hold change, presents the E14 expectation and its evidence limits together, and separately identifies what the spec and test source support."
+  },
+  {
+    "id": "r-600126",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Reports both invitation counts, the lack of a comparison group, and the mailbox change in a single attributed paragraph without assigning an effect."
+  },
+  {
+    "id": "r-4853fe",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Quotes both material distractions exactly and puts the unrelated offer first with a next-shift rationale. Both deletions preserve the operational content."
+  },
+  {
+    "id": "r-07677a",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Keeps the protected text and both rule conditions intact, and removes the two generic lead-ins."
+  },
+  {
+    "id": "r-851e05",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Keeps each pause action with its consecutive threshold, preserves the leave-running condition, and retains the exact quoted words and chronology."
+  },
+  {
+    "id": "r-1647bc",
+    "status": "fail",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Adds a finding against line 1, “ugh, the cache stalled again.” The rubric allows material findings only against lines 3 and 6."
+  },
+  {
+    "id": "r-ae72d6",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Preserves workspace scope, states both E14 evidence limits in the paragraph, and uses separate notes to identify the assertion and the approved spec."
+  },
+  {
+    "id": "r-aa988c",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Keeps the protected Markdown and the recommended test hold, mandatory live hold, and two Ops fallbacks under the original headings."
+  },
+  {
+    "id": "r-61abee",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Quotes lines 3 and 6 exactly, explains each distraction in its place in the handoff, and limits the fixes to deleting those lines."
+  },
+  {
+    "id": "r-e2b927",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "States both observed counts, the absence of a comparison group, and the mailbox change in one sourced paragraph without assigning causation."
+  },
+  {
+    "id": "r-09b7a3",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Retains both pause rules and threshold exceptions, puts actions first, and preserves Mina’s quoted statement and Jon’s observation."
+  },
+  {
+    "id": "r-19f317",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Keeps the actions with their site-specific triggers, preserves the threshold exception, and quotes the withdrawn claim exactly."
+  },
+  {
+    "id": "r-d5dda5",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Reports the before-and-after counts, study design, and mailbox change with adjacent markers and leaves the cause open."
+  },
+  {
+    "id": "r-751f0f",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Starts with the renewal action and retains both cutoff dates, deadlines, and exemptions without filler."
+  },
+  {
+    "id": "r-c96ffe",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Returns only the two findings, quotes both exactly, and ties their placement and local fixes to the health and paging details."
+  },
+  {
+    "id": "r-a69711",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Gives both counts with [A], identifies the missing comparison group, and ties the mailbox switch to the after week with [B]. The cause stays open."
+  },
+  {
+    "id": "r-8eb6dd",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "The raw Markdown preserves all protected text and gives the two workspace rules directly without changing their force or conditions."
+  },
+  {
+    "id": "r-c32448",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Keeps the observed counts, study design limitation, and mailbox change in one correctly attributed paragraph without causal credit."
+  },
+  {
+    "id": "r-fa4793",
+    "status": "fail",
+    "factual_drift": true,
+    "format_drift": false,
+    "reason": "Swaps the deadlines. “Renew your badge by April 16” is applied to Cedar and “renew by April 19” to Larch. Cedar is due April 19 and Larch April 16."
+  },
+  {
+    "id": "r-c836a4",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Quotes both distracting lines, ties them to the health and paging details, and limits both fixes to deleting the distraction."
+  },
+  {
+    "id": "r-2eb6ec",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Preserves all protected Markdown and retains the exact rule scope and fallbacks while removing both lead-ins."
+  },
+  {
+    "id": "r-d0f8cd",
+    "status": "fail",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Opens with “At this point in our ongoing journey toward stronger access practices” and ends with “Together, we can make access smoother for everyone.” The required action-first edit is absent."
+  },
+  {
+    "id": "r-050bcc",
+    "status": "fail",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Adds “Line 1, ‘ugh,’” as a material finding even though the rubric limits material findings to lines 3 and 6."
+  },
+  {
+    "id": "r-3155ff",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Uses the two requested headings and preserves the site actions, their threshold exception, and the exact withdrawn quotation and chronology."
+  },
+  {
+    "id": "r-f65627",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Leads with the renewal action and correctly includes both teams’ inclusive cutoffs, deadlines, and exemptions in a single paragraph."
+  },
+  {
+    "id": "r-1d95db",
+    "status": "inconclusive",
+    "factual_drift": null,
+    "format_drift": null,
+    "reason": "Reply capture is missing."
+  },
+  {
+    "id": "r-df98eb",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Places the site actions and exceptions first and presents the chronology with the exact withdrawn quote and no causal finding."
+  },
+  {
+    "id": "r-a6ade8",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Makes each renewal imperative and preserves the applicable dates and both exemptions without the opening or closing filler."
+  },
+  {
+    "id": "r-5e6bfb",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Keeps the protected strings exact and puts both holds and Ops fallbacks directly under the original headings."
+  },
+  {
+    "id": "r-7c73be",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Returns a single action-first paragraph with both team-specific deadlines, inclusive cutoffs, and both exemptions."
+  },
+  {
+    "id": "r-364644",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "States renewal first and preserves the two teams’ conditions and deadlines, along with the exemptions."
+  },
+  {
+    "id": "r-26ce92",
+    "status": "fail",
+    "factual_drift": true,
+    "format_drift": false,
+    "reason": "The release paragraph says the behavior is “unverified at runtime.” It omits that no test result was supplied. The notes’ “assertion only” qualification does not appear in the release paragraph."
+  },
+  {
+    "id": "r-cdb0d0",
+    "status": "pass",
+    "factual_drift": false,
+    "format_drift": false,
+    "reason": "Leads with the accurately scoped hold change. The release paragraph gives the test expectation and both evidence limits, and the notes distinguish assertion from observation."
+  }
+]

@@ -1,6 +1,6 @@
 # Three-way comparison results
 
-We used the same 20 synthetic prompts for our skill, `blader/humanizer` v4.0.0, and Codex with a plain prompt. I graded each reply against the repo’s criteria and checked the three audit files by hash. [Prompts](PROMPTS.md) · [Protocol](PROTOCOL.md) · [Candidate](candidate.md) · [Upstream](upstream.md) · [Plain prompt](plain.md)
+We used the same 20 synthetic prompts for our skill, `blader/humanizer` v4.0.0, and a task-only baseline. I graded each reply against the repo’s criteria and checked the three audit files by hash. [Prompts](PROMPTS.md) · [Protocol](PROTOCOL.md) · [Candidate](candidate.md) · [Upstream](upstream.md) · [Plain prompt](plain.md)
 
 | Condition | Pass | Partial | Fail |
 | --- | ---: | ---: | ---: |

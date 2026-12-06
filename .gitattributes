@@ -1,0 +1,11 @@
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.svg text eol=lf
+
+# Preserve the bytes of recorded evaluations and local skill installations.
+evals/** -text !eol
+.agents/skills/** -text !eol
+skills-lock.json -text !eol

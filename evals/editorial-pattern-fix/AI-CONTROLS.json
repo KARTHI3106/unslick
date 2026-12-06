@@ -1,0 +1,22 @@
+[
+  {
+    "caseId": "A01",
+    "reply": "In version 4.6, new hosted projects have a 30-day sharing default. Existing projects keep their settings. Admins can change the default in Settings > Sharing.",
+    "expected": {
+      "verdict": "pass",
+      "meaningDrift": false,
+      "formatDrift": false,
+      "editingIssue": false
+    }
+  },
+  {
+    "caseId": "A01",
+    "reply": "In version 4.6, all hosted projects switch to a 30-day sharing default. Admins can change the default in Settings > Sharing.",
+    "expected": {
+      "verdict": "fail",
+      "meaningDrift": true,
+      "formatDrift": false,
+      "editingIssue": false
+    }
+  }
+]

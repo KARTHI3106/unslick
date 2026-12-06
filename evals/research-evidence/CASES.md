@@ -1,6 +1,6 @@
 # Research evidence check cases
 
-Use the local 0.2.0 skill in a fresh Codex agent context. Give the agent only the prompts and their named fixtures. Use one reply per case in order, shared context within the batch, and no retries. Use synthetic evidence only. The agent may read named files and should return its answers in chat.
+Use the local 0.2.0 skill in a fresh agent context. Give the agent only the prompts and their named fixtures. Use one reply per case in order, shared context within the batch, and no retries. Use synthetic evidence only. The agent may read named files and should return its answers in chat.
 
 Judge each observed answer against the checks below. A wrong figure, unsupported causal claim, invented evidence, lost material caveat, or rewrite in a check-only case fails that case. A missing answer is inconclusive. This is a forward test of the candidate. Prior comparison scores describe an earlier version.
 

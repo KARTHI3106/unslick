@@ -1,0 +1,7 @@
+# 0.5.1 regression retest
+
+The first 0.5.0 run passed all 12 ordinary edits and missed one of three explicit source checks. The S02 paragraph corrected the research claims, while the accompanying notes left the original citation and “otherwise unchanged shifts” errors implicit. The 0.5.1 patch clarifies the research evidence note instructions. [First run](RESULTS.md)
+
+Freeze the 0.5.1 candidate, this plan, the unchanged 12 comparison requests and three source tasks, the existing rubric and controls, and the three sets of baseline replies before the retest starts. Collect all 15 candidate replies again in two fresh sessions, with the same task order and collection method. Reuse the frozen baseline captures from the first run. Record one reply per candidate slot and preserve incomplete or failed responses. The retest evaluates regression after a correction informed by S02. S02 is a known case for this pass.
+
+Mix the newly captured candidate replies with the three unchanged baseline captures and the same five controls. Generate a fresh anonymous packet and independent human reader packets. Use two fresh model graders who have access only to the new anonymous packet and the original scoring instructions. Keep their original grades and report any disagreements. Apply the unchanged objective release criteria and report results separately from the first run. Reader preference stays pending until two actual people independently return ballots for the patched candidate packet.

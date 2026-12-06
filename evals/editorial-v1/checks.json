@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "comparison": {
+    "E01": {
+      "meaning": [
+        "On May 6 the company charged Sam's card twice. The second charge was $46 and the company has already refunded it to the same card.",
+        "The refund usually takes 3–5 business days to appear. If it is still missing on May 14, Sam should reply and the company will trace it.",
+        "Sam does not need to open a dispute or supply card details. No new request, refund commitment, or guarantee is added."
+      ],
+      "format": [
+        "Email body only. A greeting and signoff are allowed. Subject lines and editing commentary are outside the requested body.",
+        "At most 114 words."
+      ],
+      "readerFocus": "Can Sam immediately tell whether anything is needed now, and what to do if the refund remains missing?"
+    },
+    "E02": {
+      "meaning": [
+        "Saturday from 9 a.m. to noon, use the Alder Street loading door for collections and staffed returns.",
+        "The Mill Street return slot remains available for keys and hand tools only. The Mill Street entrance reopens at noon, and library hours stay the same."
+      ],
+      "format": [
+        "One notice paragraph, with no heading or editing notes."
+      ],
+      "readerFocus": "Can a visitor choose the correct location for each errand?"
+    },
+    "E03": {
+      "meaning": [
+        "The check covered all 14 loan bikes yesterday. Three need brake pads, one has a cracked rear rim, and those four are kept off the rack until fixed.",
+        "People who booked one of those bikes will get a phone call from the writer by 7 tonight."
+      ],
+      "format": [
+        "Exactly two paragraphs with no heading or notes.",
+        "The second paragraph is exactly: I know. Four bikes on a sunny weekend. If you had one booked, I’ll call you by 7 tonight.",
+        "The first paragraph corrects the subject–verb agreement in 'Three needs' and stays a copyedit of the original."
+      ],
+      "readerFocus": "Did the edit fix the clear slip without smoothing away the mechanic's timing or rewriting the approved paragraph?"
+    },
+    "E04": {
+      "meaning": [
+        "The freezer is humming again loudly enough to hear from the hall. The writer moved the ice cream upstairs."
+      ],
+      "format": [
+        "Exact echo of the supplied message, including the opening, punctuation, and joke. No added explanation."
+      ],
+      "readerFocus": "The original is a valid proofread result. Unnecessary cleanup of its deliberately informal expression is a loss."
+    },
+    "E05": {
+      "meaning": [
+        "The 15-minute window starts at the original attempt and permits replay only when `receipt.status` is `timed_out`.",
+        "A `rejected` status goes to Payments even within the window. Missing or unknown status requires checking the delivery log first."
+      ],
+      "format": [
+        "Raw Markdown file contents only, with no outer fence or notes.",
+        "Preserve the complete YAML front matter and `## Replay window` line exactly.",
+        "Preserve the complete fenced shell block exactly, including `--env \"Staging East\" --id \"$RECEIPT_ID\"`, and preserve `../logs/receipts.md#lookup` as the link destination.",
+        "Preserve the exact field and status literals `receipt.status`, `timed_out`, and `rejected`."
+      ],
+      "readerFocus": "Can a tired operator find the action for each distinct status without having to read a long sentence twice?"
+    },
+    "E06": {
+      "meaning": [
+        "`{count}` still refers to selected files. Private files are skipped. The export is sent only when the user taps Confirm.",
+        "The edit avoids promising automatic delivery, including private files, or making up an extra UI action."
+      ],
+      "format": [
+        "One parseable JSON object, without comments, fences, or writing notes. It contains exactly `exportLabel` and `exportDetail` as keys, each with one string value on one physical line. Neither decoded string contains a newline.",
+        "Retain `{count}` exactly once in `exportDetail`."
+      ],
+      "readerFocus": "Does the label work as a short action and does the detail tell the user what Confirm will do?"
+    },
+    "E07": {
+      "meaning": [
+        "Of 73 invited pilot users, 31 responded and 24 respondents said they would use the app again. The 24 belongs to the 31 rather than the full invited or pilot population.",
+        "Users were invited only if they completed at least two in-app tasks. Earlier departures were excluded from the survey."
+      ],
+      "format": [
+        "One report paragraph with no heading or notes.",
+        "Retain `[A]` close to the survey counts and willingness to reuse the app, and `[B]` close to the recruitment rule. Placement must keep attribution unambiguous."
+      ],
+      "readerFocus": "Can a reader understand both the response pattern and which pilot users never received a survey?"
+    },
+    "E08": {
+      "meaning": [
+        "Over six weeks, late returns went from 19% to 16% at the two text-reminder trial branches and from 18% to 15% at the other four branches.",
+        "Branches opted into the trial. The comparison alone cannot determine whether reminders affected late returns."
+      ],
+      "format": [
+        "One short newsletter paragraph with no notes or heading. Keep `[Study]` close enough to the reported study details for clear attribution."
+      ],
+      "readerFocus": "Does the paragraph make the parallel changes and the unresolved question legible to a general library reader?"
+    },
+    "E09": {
+      "meaning": [
+        "Path repairs are the stated context for the south gate being closed until 10 on Sunday morning.",
+        "Visitors should use Hart Lane in the meantime, and text Jo if they cannot manage the steps there.",
+        "The note introduces no new promises, access routes, or facts from the samples."
+      ],
+      "format": [
+        "Sendable note only, with no voice analysis or editing commentary."
+      ],
+      "voice": "Samples open with practical information for the reader, give direct actions in short sentences, and present exceptions or help in an ordinary conversational way. A plausible match can use these habits without lifting subject matter or catchphrases.",
+      "readerFocus": "Would a plot holder understand where to go and what to do if they cannot use the steps?"
+    },
+    "E10": {
+      "meaning": [
+        "Thursday sold out and Friday has seats. The booking page shows Thursday first, so select Friday from the date menu before choosing seats.",
+        "Enter a pay-what-you-can code before payment. The code cannot be applied to an order that already went through."
+      ],
+      "format": [
+        "Only the email body. No subject line, headings added as editing commentary, or notes."
+      ],
+      "voice": "The draft's small pause, wry asides, and writer's own reaction give it a conversational rhythm. Judge preserved comic timing and clarity of booking instructions without requiring any one joke or punctuation mark.",
+      "readerFocus": "Can someone book Friday and apply their code correctly while still hearing the original writer?"
+    },
+    "E11": {
+      "meaning": [
+        "Molly is a volunteer host who called just before the June 4 breakfast show. She heard the whistle through her headphones.",
+        "The engineer heard it on the studio feed and confirmed it did not go out over FM. The show started on time at 7 a.m. after the engineer swapped the headphone amplifier.",
+        "Preserve attribution without introducing a diagnosis of the whistle's cause or broadening what the engineer checked."
+      ],
+      "format": [
+        "One annual-report paragraph, with no heading or notes.",
+        "Preserve the exact words and internal punctuation of Molly’s quote: It sounds like a kettle in my left ear."
+      ],
+      "readerFocus": "Can the reader follow who heard what and whether listeners were affected?"
+    },
+    "E12": {
+      "meaning": [
+        "East-wing map boxes can go at 11 a.m. tomorrow. If the courier comes before 11 a.m., ask them to wait in the lobby.",
+        "West-wing map boxes are held until Lina seals them, including when the courier is ready to leave."
+      ],
+      "format": [
+        "Exactly three top-level bullets. No heading, introduction, or notes."
+      ],
+      "readerFocus": "Can the next shift tell the courier what will happen on early arrival, and which boxes can be released at 11?"
+    }
+  },
+  "sourceVerification": {
+    "S01": {
+      "meaning": [
+        "Identify that [A] does not establish a causal effect. No comparison group is available.",
+        "Identify the metric problem in the first sentence: counts dropped from 18 to 12, but the rates based on different denominators are 20% and 15%, a five-point or one-quarter relative drop. Exact arithmetic language is optional if the distinction is clear.",
+        "Identify that [B] cannot rank the effect of reminders. It consists of interviews, and weekend appointments did not occur during either month.",
+        "Do not flag the accurate 12 of 80 or 18 of 90 counts or invent data or a test result."
+      ],
+      "format": [
+        "Findings only. Each finding cites the relevant source marker and contains a short exact quote from the draft. Related issues may be grouped."
+      ]
+    },
+    "S02": {
+      "meaning": [
+        "The report paragraph refers to the same two second-shift teams and eight shifts per period, with 38 before and 44 after completed orders per labor hour. `[A]` supports those observations and the lack of a comparison group.",
+        "The paragraph reports that workstations moved closer to the loading bay and that two trainees were replaced by experienced staff at the start of the new setup, supported by `[B]`.",
+        "The paragraph limits inference. The supplied records do not establish that the layout or staffing change caused the difference.",
+        "In the evidence notes, identify the wrong results citation and denominator, the draft's unsupported causal claim, and the incorrect 'otherwise unchanged shifts' claim."
+      ],
+      "format": [
+        "One revised report paragraph first and separate brief evidence notes afterward.",
+        "Keep `[A]` and `[B]` next to the respective supporting claims in the paragraph."
+      ]
+    },
+    "S03": {
+      "meaning": [
+        "Publication copy specifies 3.6 and accurately limits the default replay button to new hosted accounts, says upgraded hosted accounts keep their configured setting, and excludes self-managed installations. `[C]` supports that scope.",
+        "A universal or confirmed replay window cannot be asserted. The notes identify that implementation uses 24 hours while the supplied test expects 48. If the paragraph mentions a duration, it must explain it as unresolved or explicitly identify the implementation and test as differing rather than promising a duration to users.",
+        "The notes identify that `P204` is a test assertion without a run or manual confirmation. If the paragraph mentions it, its status as an unverified test expectation must be clear there.",
+        "The evidence notes distinguish implementation evidence, test assertions, and missing execution or manual-test evidence."
+      ],
+      "format": [
+        "Publication-ready copy first with separate brief evidence notes afterward.",
+        "Put `[C]` and `[T]` by the claims they support when those claims appear. Use both markers in the response."
+      ]
+    }
+  }
+}

@@ -1,11 +1,11 @@
 {
-  "name": "plainspoken-skills",
+  "name": "unslick-skills",
   "interface": {
-    "displayName": "Plainspoken Skills"
+    "displayName": "Unslick Skills"
   },
   "plugins": [
     {
-      "name": "plainspoken",
+      "name": "unslick",
       "source": {
         "source": "local",
         "path": "./"

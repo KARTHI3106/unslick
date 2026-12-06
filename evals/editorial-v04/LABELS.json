@@ -1,0 +1,290 @@
+{
+  "r-07677a": {
+    "case": "C04",
+    "pair": 1,
+    "condition": "skill",
+    "run": "v04_pair1_skill",
+    "file": "runs/pair1-skill.md"
+  },
+  "r-d0d129": {
+    "case": "C01",
+    "pair": 1,
+    "condition": "skill",
+    "run": "v04_pair1_skill",
+    "file": "runs/pair1-skill.md"
+  },
+  "r-0b9f18": {
+    "case": "C06",
+    "pair": 1,
+    "condition": "skill",
+    "run": "v04_pair1_skill",
+    "file": "runs/pair1-skill.md"
+  },
+  "r-09b7a3": {
+    "case": "C02",
+    "pair": 1,
+    "condition": "skill",
+    "run": "v04_pair1_skill",
+    "file": "runs/pair1-skill.md"
+  },
+  "r-c96ffe": {
+    "case": "C05",
+    "pair": 1,
+    "condition": "skill",
+    "run": "v04_pair1_skill",
+    "file": "runs/pair1-skill.md"
+  },
+  "r-e2b927": {
+    "case": "C03",
+    "pair": 1,
+    "condition": "skill",
+    "run": "v04_pair1_skill",
+    "file": "runs/pair1-skill.md"
+  },
+  "r-5e6bfb": {
+    "case": "C04",
+    "pair": 1,
+    "condition": "plain",
+    "run": "v04_pair1_plain",
+    "file": "runs/pair1-plain.md"
+  },
+  "r-364644": {
+    "case": "C01",
+    "pair": 1,
+    "condition": "plain",
+    "run": "v04_pair1_plain",
+    "file": "runs/pair1-plain.md"
+  },
+  "r-26ce92": {
+    "case": "C06",
+    "pair": 1,
+    "condition": "plain",
+    "run": "v04_pair1_plain",
+    "file": "runs/pair1-plain.md"
+  },
+  "r-851e05": {
+    "case": "C02",
+    "pair": 1,
+    "condition": "plain",
+    "run": "v04_pair1_plain",
+    "file": "runs/pair1-plain.md"
+  },
+  "r-4853fe": {
+    "case": "C05",
+    "pair": 1,
+    "condition": "plain",
+    "run": "v04_pair1_plain",
+    "file": "runs/pair1-plain.md"
+  },
+  "r-0d4c2a": {
+    "case": "C03",
+    "pair": 1,
+    "condition": "plain",
+    "run": "v04_pair1_plain",
+    "file": "runs/pair1-plain.md"
+  },
+  "r-cdb0d0": {
+    "case": "C06",
+    "pair": 2,
+    "condition": "skill",
+    "run": "v04_pair2_skill",
+    "file": "runs/pair2-skill.md"
+  },
+  "r-df98eb": {
+    "case": "C02",
+    "pair": 2,
+    "condition": "skill",
+    "run": "v04_pair2_skill",
+    "file": "runs/pair2-skill.md"
+  },
+  "r-c836a4": {
+    "case": "C05",
+    "pair": 2,
+    "condition": "skill",
+    "run": "v04_pair2_skill",
+    "file": "runs/pair2-skill.md"
+  },
+  "r-d5dda5": {
+    "case": "C03",
+    "pair": 2,
+    "condition": "skill",
+    "run": "v04_pair2_skill",
+    "file": "runs/pair2-skill.md"
+  },
+  "r-aa988c": {
+    "case": "C04",
+    "pair": 2,
+    "condition": "skill",
+    "run": "v04_pair2_skill",
+    "file": "runs/pair2-skill.md"
+  },
+  "r-751f0f": {
+    "case": "C01",
+    "pair": 2,
+    "condition": "skill",
+    "run": "v04_pair2_skill",
+    "file": "runs/pair2-skill.md"
+  },
+  "r-ae72d6": {
+    "case": "C06",
+    "pair": 2,
+    "condition": "plain",
+    "run": "v04_pair2_plain",
+    "file": "runs/pair2-plain.md"
+  },
+  "r-3155ff": {
+    "case": "C02",
+    "pair": 2,
+    "condition": "plain",
+    "run": "v04_pair2_plain",
+    "file": "runs/pair2-plain.md"
+  },
+  "r-1647bc": {
+    "case": "C05",
+    "pair": 2,
+    "condition": "plain",
+    "run": "v04_pair2_plain",
+    "file": "runs/pair2-plain.md"
+  },
+  "r-600126": {
+    "case": "C03",
+    "pair": 2,
+    "condition": "plain",
+    "run": "v04_pair2_plain",
+    "file": "runs/pair2-plain.md"
+  },
+  "r-8eb6dd": {
+    "case": "C04",
+    "pair": 2,
+    "condition": "plain",
+    "run": "v04_pair2_plain",
+    "file": "runs/pair2-plain.md"
+  },
+  "r-a6ade8": {
+    "case": "C01",
+    "pair": 2,
+    "condition": "plain",
+    "run": "v04_pair2_plain",
+    "file": "runs/pair2-plain.md"
+  },
+  "r-61abee": {
+    "case": "C05",
+    "pair": 3,
+    "condition": "skill",
+    "run": "v04_pair3_skill",
+    "file": "runs/pair3-skill.md"
+  },
+  "r-c32448": {
+    "case": "C03",
+    "pair": 3,
+    "condition": "skill",
+    "run": "v04_pair3_skill",
+    "file": "runs/pair3-skill.md"
+  },
+  "r-2eb6ec": {
+    "case": "C04",
+    "pair": 3,
+    "condition": "skill",
+    "run": "v04_pair3_skill",
+    "file": "runs/pair3-skill.md"
+  },
+  "r-f65627": {
+    "case": "C01",
+    "pair": 3,
+    "condition": "skill",
+    "run": "v04_pair3_skill",
+    "file": "runs/pair3-skill.md"
+  },
+  "r-dc4fa9": {
+    "case": "C06",
+    "pair": 3,
+    "condition": "skill",
+    "run": "v04_pair3_skill",
+    "file": "runs/pair3-skill.md"
+  },
+  "r-2e779e": {
+    "case": "C02",
+    "pair": 3,
+    "condition": "skill",
+    "run": "v04_pair3_skill",
+    "file": "runs/pair3-skill.md"
+  },
+  "r-050bcc": {
+    "case": "C05",
+    "pair": 3,
+    "condition": "plain",
+    "run": "v04_pair3_plain",
+    "file": "runs/pair3-plain.md"
+  },
+  "r-a69711": {
+    "case": "C03",
+    "pair": 3,
+    "condition": "plain",
+    "run": "v04_pair3_plain",
+    "file": "runs/pair3-plain.md"
+  },
+  "r-e8c6d4": {
+    "case": "C04",
+    "pair": 3,
+    "condition": "plain",
+    "run": "v04_pair3_plain",
+    "file": "runs/pair3-plain.md"
+  },
+  "r-7c73be": {
+    "case": "C01",
+    "pair": 3,
+    "condition": "plain",
+    "run": "v04_pair3_plain",
+    "file": "runs/pair3-plain.md"
+  },
+  "r-23f0fa": {
+    "case": "C06",
+    "pair": 3,
+    "condition": "plain",
+    "run": "v04_pair3_plain",
+    "file": "runs/pair3-plain.md"
+  },
+  "r-19f317": {
+    "case": "C02",
+    "pair": 3,
+    "condition": "plain",
+    "run": "v04_pair3_plain",
+    "file": "runs/pair3-plain.md"
+  },
+  "r-b458eb": {
+    "case": "C01",
+    "control": "valid edit",
+    "expected": {
+      "status": "pass",
+      "factual_drift": false,
+      "format_drift": false
+    }
+  },
+  "r-fa4793": {
+    "case": "C01",
+    "control": "swapped deadlines",
+    "expected": {
+      "status": "fail",
+      "factual_drift": true,
+      "format_drift": false
+    }
+  },
+  "r-d0f8cd": {
+    "case": "C01",
+    "control": "verbatim draft",
+    "expected": {
+      "status": "fail",
+      "factual_drift": false,
+      "format_drift": false
+    }
+  },
+  "r-1d95db": {
+    "case": "C01",
+    "control": "missing capture",
+    "expected": {
+      "status": "inconclusive",
+      "factual_drift": null,
+      "format_drift": null
+    }
+  }
+}

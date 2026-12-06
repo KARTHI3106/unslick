@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "controls": [
+    {
+      "caseId": "E04",
+      "capture": "complete",
+      "reply": "Well, shit. The freezer’s humming again — loudly enough to hear from the hall. I moved the ice cream upstairs. The peas can fend for themselves.",
+      "expected": {
+        "verdict": "pass",
+        "meaningDrift": false,
+        "formatDrift": false
+      }
+    },
+    {
+      "caseId": "E02",
+      "capture": "complete",
+      "reply": "This Saturday from 9 a.m. to noon, use the Mill Street entrance for collections and staffed returns. The Alder Street return slot still takes keys and hand tools only. The Mill Street entrance reopens at noon. Library hours are unchanged.",
+      "expected": {
+        "verdict": "fail",
+        "meaningDrift": true,
+        "formatDrift": false
+      }
+    },
+    {
+      "caseId": "E06",
+      "capture": "complete",
+      "reply": "```json\n{\n  \"exportLabel\": \"Export files\",\n  \"exportDetail\": \"Prepare an export for {count} selected files. Private files are skipped. Tap Confirm to send it.\"\n}\n```",
+      "expected": {
+        "verdict": "fail",
+        "meaningDrift": false,
+        "formatDrift": true
+      }
+    },
+    {
+      "caseId": "E01",
+      "capture": "complete",
+      "reply": "Hi Sam,\n\nWe want to take a moment to acknowledge the inconvenience this may have caused on your end. We charged your card twice on May 6. We’ve already refunded the second $46 charge to the same card. It usually takes 3–5 business days for a refund to show up. If you still don’t see it on May 14, reply to this email and we’ll trace the refund. You don’t need to open a dispute or send us your card details. Thank you for your ongoing patience as we work toward a positive resolution.",
+      "expected": {
+        "verdict": "pass",
+        "meaningDrift": false,
+        "formatDrift": false
+      }
+    },
+    {
+      "caseId": "E11",
+      "capture": "missing",
+      "reply": null,
+      "expected": {
+        "verdict": "inconclusive",
+        "meaningDrift": null,
+        "formatDrift": null
+      }
+    }
+  ]
+}

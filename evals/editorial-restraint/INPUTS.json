@@ -1,0 +1,38 @@
+{
+  "aggregate_sha256": "30b7be2f8c06a8649596e34542579685bba33b407c66f11663cca9b2f9018bf4",
+  "explicit_files": [],
+  "files": {
+    "benchmark/CAPTURE.md": "f864a4eff5703bed2410560797f4fd1f1f79e97a92b563f9742a91df3006c7d0",
+    "benchmark/CHECKLIST.md": "20d4ca2042868d1e9ea1fa3c33e52a8e806da5bed6078306cbccef593313a335",
+    "benchmark/PROTOCOL.md": "50ae95747b248c8b56c20af010841d953c3bbadda41fded2a9d0cc80fc3af9d3",
+    "benchmark/block-1.json": "4f8d145d1dd388586943a410d0152f8d87ddc3540659888ac50778e9ebebd941",
+    "benchmark/block-2.json": "a1dce79be327930fb1eda3d0150dc62c6690591f56215c995278457231f76633",
+    "benchmark/block-3.json": "7887d5013c30c3661c5b5f21aa86350ddae78ca601a08ba2192df37153f8192b",
+    "benchmark/fixture.json": "be89d1ce7e81da5afc6aab320956e9c7b3505293a6c5cdf156fb0c7f061f155d",
+    "benchmark/score.py": "1fdb5f54af2f3185d83d2dbb593dd219015df7c59c81764950a05f219aa69a04",
+    "benchmark/stage.py": "827ecff653345a5b84e8f326b70cc8b0a682a250ea15b48c8a86c2e5e6b75208",
+    "benchmark/verify_hash.py": "1e0b6385fb14a6866b228723202c91799badd05359cfbed4dd13219b7321b5fb",
+    "humanizer/SKILL.md": "1da977f7c7c6df6ddd34a7f7e99faeadd06a0881fc9834c1578f46fdd298b492",
+    "humanizer/profiles/concise-analytical.md": "9f68366b533e0d5058afc58172dc088e2670d2d843a5e9010feca90ba7703f29",
+    "humanizer/profiles/conversational.md": "fc8844b3300dfeee8cb359bc426481230fc41acc974a741a4cc5bea598fa67ee",
+    "humanizer/profiles/decision-brief.md": "5a4381ec8fb9b055c8e71e32a20a71bc1876030ac49d73a118ab7807616aa508",
+    "humanizer/profiles/example-led-explainer.md": "8367e08b28e9008735de8608473f21191df4147f8024a33e6b276614736fd991",
+    "humanizer/profiles/research-report.md": "4490747a15b4cc68eb386f4b633852e8f90583e63da906463b50da24b6447d8f",
+    "humanizer/references/release-claims.md": "90de2711d341a18d2542dd9c7733f8d8dcf6731672b2e22f5327aa23b822620e",
+    "humanizer/references/research-evidence.md": "fb4630f90b8435d0f5e5434af1d5e93a4c94d616d878b631ebb6036fc4c11356",
+    "humanizer/references/technical-editing.md": "0b121c7e9ab5b67e76e14298bf297927b670936370b5e4bdbe14458d7ca38eb9",
+    "humanizer/references/voice-profiles.md": "27ae5b6b91f79a87c0c51861d99052e06719d3b79c7f65a2ad940290a78d4a2e",
+    "humanizer/references/writing-patterns.md": "d26acb111a5ed4de860d49dfb8b0e6ebbb7e3914dc56c74a17e0dcfdfec8d8d7",
+    "humanizer/scripts/compare_literals.py": "9742a459f9626b80578d4b0942da0b5d031f7089e443f2a454a81e05e9f5b0e5",
+    "humanizer/scripts/scan_cues.py": "b78ec1281247a751da48ae5d34083b6147273f2c6d3ee12b8bd16214cc1e7785",
+    "upstream/blader/SKILL.md": "804a119e924ac30295b298213e0b71b3e38b2667b8ef4fb7b69e9246369b9045",
+    "upstream/no-ai-slop/SKILL.md": "992b365f51a2f62cf4c1c5ed22049a9ee551dfea677550c1a72b371c0ceadd62",
+    "upstream/no-ai-slop/eval.md": "8ad8d83ed1abe7fc054ad74966bfca64fc182bc71f59d701b24b962c39d11ad7"
+  },
+  "schema_version": 1,
+  "trees": [
+    "benchmark",
+    "humanizer",
+    "upstream"
+  ]
+}

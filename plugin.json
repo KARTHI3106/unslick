@@ -1,24 +1,24 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "plainspoken",
-  "version": "0.2.0",
+  "name": "unslick",
+  "version": "0.5.6",
   "description": "Edit AI-sounding prose, audit a draft, match a voice, or check research and release claims against evidence.",
   "author": {
     "name": "KARTHI3106",
     "url": "https://github.com/KARTHI3106"
   },
-  "homepage": "https://github.com/KARTHI3106/plainspoken",
-  "repository": "https://github.com/KARTHI3106/plainspoken",
+  "homepage": "https://github.com/KARTHI3106/unslick",
+  "repository": "https://github.com/KARTHI3106/unslick",
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Plainspoken",
+        "displayName": "Unslick",
         "shortDescription": "Edit AI-written prose",
         "category": "Productivity",
-        "longDescription": "Plainspoken edits draft prose for its intended reader. Ask it to smooth a paragraph, audit a draft with exact quotes, or use a voice profile for an edit. For a research or release check, share your sources so it can identify supported corrections and open questions. It preserves technical details, citations, and uncertainty.",
+        "longDescription": "Unslick edits draft prose for its intended reader. Ask it to smooth a paragraph, audit writing with exact quotes, apply an editorial preset, or match a sample of your writing. For a research or release check, share your sources so it can identify supported corrections and open questions.",
         "developerName": "KARTHI3106",
-        "logo": "./assets/humanizer-icon.svg",
-        "composerIcon": "./assets/humanizer-icon.svg"
+        "logo": "./assets/unslick-icon.svg",
+        "composerIcon": "./assets/unslick-icon.svg"
       }
     }
   }
