@@ -8,7 +8,7 @@ Build from the root of the repo with `python -B scripts/build_plugins.py`. Use `
 
 The 0.5.5 packages passed clean extraction and scanner and literal-comparison tests. Their local marketplace installation was verified in an isolated profile under the previous invocation name.
 
-For 0.5.6, all 30 unit tests passed. Both plugin archives contain the renamed `skills/unslick/SKILL.md`. A clean project scan discovered the standalone `unslick` skill, and a local marketplace install discovered `unslick:unslick`. The replay stager accepted both the historical and current package layouts.
+For 0.5.6, all 31 unit tests passed, including the license packaging check. Both plugin archives contain the renamed `skills/unslick/SKILL.md`. A clean project scan discovered the standalone `unslick` skill, and a local marketplace install discovered `unslick:unslick`. The replay stager accepted both the historical and current package layouts.
 
 The archived 0.5.1 retest and 0.5.5 technical follow-up inputs still verify against their original manifests after moving them outside the checkout. The product rename does not change those benchmark inputs or results.
 
