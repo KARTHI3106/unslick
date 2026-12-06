@@ -18,6 +18,10 @@ Unslick can check claims already in a draft against the sources you supply. For 
 
 ### Check a release note against a Git diff
 
+Here, 2.7 is the version of a fictional app that changed how it retries failed uploads.
+
+A Git diff shows what changed in the code. Give Unslick the draft release note and the diff for the release you’re describing. It checks the draft’s claims against the code before polishing, then explains any corrections in a short note.
+
 **Draft**
 
 > All failed uploads retry automatically in 2.7.
@@ -33,11 +37,13 @@ Unslick can check claims already in a draft against the sources you supply. For 
  }
 ```
 
+The line marked `-` is the old rule. The lines marked `+` are the new rule. Before 2.7, the function returned zero automatic retries. In 2.7, the new `if` line keeps that behavior for uploads over 50 MB. That exception is why “all failed uploads” is too broad.
+
 **Unslick**
 
 > In 2.7, failed uploads of 50 MB or less retry automatically up to twice. Uploads over 50 MB require a manual retry.
 
-The patch sets the cutoff that the draft missed. The supplied test excerpt covers 50 MB and 51 MB as expected behavior. A recorded test run would support a claim that those tests passed. [Full example with test excerpt](examples/upload-retries.md) · [Recorded rewrite and evidence note](evals/comparison/candidate.md#h05)
+The diff supports the corrected retry limit. The test excerpt shows what should happen at 50 MB and 51 MB. A test result would be needed to say those tests passed, and a rollout record would be needed to say where the change is live. [Full example with test excerpt](examples/upload-retries.md) · [Recorded rewrite and evidence note](evals/comparison/candidate.md#h05)
 
 The same workflow can turn “SMS reminders caused the rate to fall” into a description of what a before-and-after study observed, with the study’s limitations and citations intact. Ask for a check alone if you want findings before editing. [Worked research example](docs/usage.md#check-research-claims-against-your-sources)
 
@@ -77,10 +83,22 @@ Add `--global` for a user-wide install. Open a new session and select `unslick`.
 
 ## Quick try
 
-After installation, open a new session in your project. Select `unslick` for a standalone installation or `unslick:unslick` for a plugin installation. Paste a draft with your request.
+After installation, open a new session in your project.
+
+### Try it in Claude Code
+
+If you installed the plugin, paste this into Claude Code. For a standalone skill install, use `/unslick` in place of `/unslick:unslick`.
 
 ```text
-$unslick Make this sound natural. Return only the revised text.
+/unslick:unslick Make this sound natural and return only the revised text. "Before getting into the details, it's worth noting that exports run at noon."
+```
+
+### Try it in Codex
+
+Type `$` to open the skill picker. Select `unslick:unslick` for the plugin or `unslick` for the standalone skill, then add this prompt.
+
+```text
+Make this sound natural. Return only the revised text.
 
 Before getting into the details, it's worth noting that exports run at noon.
 ```
